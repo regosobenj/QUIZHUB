@@ -369,7 +369,7 @@
     btnRevealAll.addEventListener('click', () => {
       Swal.fire({
         title: 'Reveal all answers?',
-        text: 'Reveal correct answers for all questions in study mode?',
+        text: 'This will fill in and reveal the correct answers for all questions in this exam.',
         showCancelButton: true,
         confirmButtonText: 'Reveal All',
         cancelButtonText: 'Cancel',
@@ -385,16 +385,36 @@
       }).then((result) => {
         if (result.isConfirmed) {
           questions.forEach(q => {
-            if (!userResponses[q.id]) {
-              userResponses[q.id] = { answers: [], isCorrect: true, submitted: true };
-            } else {
-              userResponses[q.id].submitted = true;
+            let correctAns = [];
+            if (q.type === 'multiple_choice') {
+              correctAns = q.correct_answers ? [...q.correct_answers] : [];
+            } else if (q.type === 'matching') {
+              correctAns = q.pairs ? q.pairs.map(p => p.answer) : [];
+            } else if (q.type === 'true_false_group') {
+              correctAns = q.items ? q.items.map(it => it.answer) : [];
+            } else if (q.type === 'text_input') {
+              correctAns = q.accepted_answers ? [q.accepted_answers[0]] : [];
             }
+            userResponses[q.id] = { answers: correctAns, isCorrect: true, submitted: true };
           });
           saveState();
           renderGrid();
           renderQuestion(currentIndex);
           updateStats();
+
+          Swal.fire({
+            title: 'Answers Revealed!',
+            text: 'All correct answers have been displayed.',
+            icon: 'success',
+            timer: 1600,
+            showConfirmButton: false,
+            buttonsStyling: false,
+            customClass: {
+              popup: 'paradigm-swal',
+              title: 'paradigm-swal-title',
+              htmlContainer: 'paradigm-swal-text'
+            }
+          });
         }
       });
     });

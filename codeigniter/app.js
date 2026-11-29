@@ -247,30 +247,85 @@
     });
 
     btnResetQuiz.addEventListener('click', () => {
-      if (confirm('Are you sure you want to reset all answers and progress?')) {
-        userResponses = {};
-        flaggedQuestions.clear();
-        saveState();
-        renderGrid();
-        renderQuestion(currentIndex);
-        updateStats();
-      }
+      Swal.fire({
+        title: 'Reset this exam?',
+        text: 'All your answers, progress, and flags will be cleared.',
+        showCancelButton: true,
+        confirmButtonText: 'Reset Exam',
+        cancelButtonText: 'Cancel',
+        buttonsStyling: false,
+        customClass: {
+          popup: 'paradigm-swal',
+          title: 'paradigm-swal-title',
+          htmlContainer: 'paradigm-swal-text',
+          actions: 'paradigm-swal-actions',
+          confirmButton: 'paradigm-swal-confirm',
+          cancelButton: 'paradigm-swal-cancel'
+        }
+      }).then((result) => {
+        if (result.isConfirmed) {
+          userResponses = {};
+          flaggedQuestions.clear();
+          currentIndex = 0;
+          saveState();
+          renderGrid();
+          renderQuestion(currentIndex);
+          updateStats();
+        }
+      });
     });
 
     btnRevealAll.addEventListener('click', () => {
-      if (confirm('Reveal correct answers for all questions in study mode?')) {
-        questions.forEach(q => {
-          if (!userResponses[q.id]) {
-            userResponses[q.id] = { answers: [], isCorrect: true, submitted: true };
-          } else {
-            userResponses[q.id].submitted = true;
-          }
-        });
-        saveState();
-        renderGrid();
-        renderQuestion(currentIndex);
-        updateStats();
-      }
+      Swal.fire({
+        title: 'Reveal all answers?',
+        text: 'This will fill in and reveal the correct answers for all questions in this exam.',
+        showCancelButton: true,
+        confirmButtonText: 'Reveal All',
+        cancelButtonText: 'Cancel',
+        buttonsStyling: false,
+        customClass: {
+          popup: 'paradigm-swal',
+          title: 'paradigm-swal-title',
+          htmlContainer: 'paradigm-swal-text',
+          actions: 'paradigm-swal-actions',
+          confirmButton: 'paradigm-swal-confirm',
+          cancelButton: 'paradigm-swal-cancel'
+        }
+      }).then((result) => {
+        if (result.isConfirmed) {
+          questions.forEach(q => {
+            let correctAns = [];
+            if (q.type === 'multiple_choice') {
+              correctAns = q.correct_answers ? [...q.correct_answers] : [];
+            } else if (q.type === 'matching') {
+              correctAns = q.pairs ? q.pairs.map(p => p.answer) : [];
+            } else if (q.type === 'true_false_group') {
+              correctAns = q.items ? q.items.map(it => it.answer) : [];
+            } else if (q.type === 'text_input') {
+              correctAns = q.accepted_answers ? [q.accepted_answers[0]] : [];
+            }
+            userResponses[q.id] = { answers: correctAns, isCorrect: true, submitted: true };
+          });
+          saveState();
+          renderGrid();
+          renderQuestion(currentIndex);
+          updateStats();
+
+          Swal.fire({
+            title: 'Answers Revealed!',
+            text: 'All correct answers have been displayed.',
+            icon: 'success',
+            timer: 1600,
+            showConfirmButton: false,
+            buttonsStyling: false,
+            customClass: {
+              popup: 'paradigm-swal',
+              title: 'paradigm-swal-title',
+              htmlContainer: 'paradigm-swal-text'
+            }
+          });
+        }
+      });
     });
 
     // Modal Events
