@@ -1652,3 +1652,204 @@ body.authenticated .login-overlay {
     grid-template-columns: 1fr;
   }
 }
+
+/* ===== Global Live Exam Countdown Widget (Paradigm Theme) ===== */
+.paradigm-countdown-widget {
+  position: relative;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  user-select: none;
+}
+
+.countdown-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: var(--bg-input, #141414);
+  border: 1.5px dashed rgba(255, 255, 255, 0.65);
+  border-radius: 9999px;
+  padding: 0.35rem 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.countdown-pill:hover {
+  background: #1f1f1f;
+  border-style: solid;
+  border-color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.countdown-pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+  animation: pulseDot 1.6s ease-in-out infinite;
+}
+
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.35; transform: scale(0.75); }
+}
+
+.countdown-meta {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.countdown-label {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: rgba(255, 255, 255, 0.65);
+  text-transform: uppercase;
+}
+
+.countdown-label.is-ongoing {
+  color: #10b981;
+}
+
+.countdown-timer {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown-toggle-icon {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+  margin-left: 2px;
+}
+
+.countdown-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 320px;
+  background: #181818;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  padding: 1.25rem;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.85);
+  z-index: 999;
+  animation: dropFade 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.countdown-dropdown.hidden {
+  display: none;
+}
+
+@keyframes dropFade {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.countdown-dropdown-header {
+  margin-bottom: 0.85rem;
+  border-bottom: 1.5px dashed rgba(255, 255, 255, 0.25);
+  padding-bottom: 0.65rem;
+}
+
+.schedule-badge {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #141414;
+  background: #ffffff;
+  padding: 2px 7px;
+  border-radius: 6px;
+  margin-bottom: 0.3rem;
+}
+
+.countdown-dropdown-header h4 {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.schedule-date-group {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0.85rem 0 0.4rem 0;
+}
+
+.schedule-date-group:first-child {
+  margin-top: 0;
+}
+
+.schedule-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.55rem 0.65rem;
+  border-radius: 12px;
+  background: #141414;
+  border: 1px dashed rgba(255, 255, 255, 0.2);
+  margin-bottom: 0.35rem;
+  transition: all 0.15s ease;
+}
+
+.schedule-item:hover, .schedule-item.active-exam {
+  border-style: solid;
+  border-color: #ffffff;
+  background: #202020;
+}
+
+.item-left {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.item-code {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.item-room {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.65);
+  font-weight: 600;
+}
+
+.item-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.2;
+}
+
+.item-time {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 500;
+}
+
+.item-status {
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.status-upcoming {
+  color: rgba(255, 255, 255, 0.85);
+  font-variant-numeric: tabular-nums;
+}
+
+.status-ongoing {
+  color: #10b981;
+}
+
+.status-done {
+  color: rgba(255, 255, 255, 0.35);
+}

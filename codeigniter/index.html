@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Web System Technologies Midterm Simulator</title>
+  <title>IT0049 - Midterm Simulator</title>
   <link rel="icon" type="image/png" href="../icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +18,7 @@
     <div class="login-card">
       <div class="login-logo">
         <span class="login-logo-icon">🔒</span>
-        <h1 class="login-title">Web System Technologies Midterm</h1>
+        <h1 class="login-title">IT0049 - Midterm</h1>
         <p class="login-subtitle">Enter the password to access.</p>
       </div>
       <div class="login-body">
@@ -31,12 +31,7 @@
 
   <script>
     const VALID_HASHES = [
-      '6db434a9b0cd52c5329b53603d776acfe5e60b7b8cf977b9395d1bb049ba2b07',
-      '6c7d6aecbb61ab1dff69c3f4ffa90c6bf1a2afdbc5b8da7cbf77f70d31dbc001', // ACS2026
-      '3b9cc1e67a8f08a70a151a79b98631f76f717755d3aa7f2d943ffb816f104e13', // AD2026
-      '12a7cff00a2d4279deddb037a9b9614e3277ea4af7d8003c1f218ae1a2c48001', // WC2026
-      'dbce42c01b147bf1288fe8c20fb02ff4cdb77951fe348cd6f45ea44a18793880', // EM2026
-      '13ef0c436a851a1c594da8887487aa4251fabe8250c8774f76182cf08189c415'  // BLR2026
+      '7bb5706474311f73ef462cbb6f623b987056d208f5250a10925e48754e5d9870'  // finals2026
     ];
 
     async function sha256(message) {
@@ -90,7 +85,7 @@
         <span class="logo-icon">🌐</span>
         <div class="logo-text">
           <a href="../index.html" style="color:var(--text-secondary); text-decoration:none; font-size:0.8rem; display:block; margin-bottom:4px;">← Back to Hub</a>
-          <h1>Web System Technologies Midterm</h1>
+          <h1>IT0049 - Midterm</h1>
           <span class="sub">Exam Simulator & Reviewer</span>
         </div>
       </div>
@@ -210,5 +205,6 @@
   <!-- Scripts -->
   <script src="questions.js"></script>
   <script src="app.js"></script>
+  <script src="../countdown.js"></script>
 </body>
 </html>

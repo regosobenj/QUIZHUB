@@ -45,8 +45,8 @@
 
     <div class="quiz-grid">
       
-      <!-- CCST Quiz Card (Disabled) -->
-      <div class="quiz-card disabled-card">
+      <!-- CCST Quiz Card -->
+      <a href="ccst/index.html" class="quiz-card" data-quiz="ccst">
         <div class="quiz-card-banner ccst-banner">
           <span class="banner-icon">🌐</span>
         </div>
@@ -55,18 +55,18 @@
           <p>Cisco Certified Support Technician Networking exam simulator. Covers standards, media, endpoints, and security.</p>
           <div class="quiz-card-footer">
             <span class="q-count">86 Questions</span>
-            <span class="btn-start">Unavailable</span>
+            <span class="btn-start">Start Quiz →</span>
           </div>
         </div>
-      </div>
+      </a>
 
-      <!-- Web System Technologies Midterm Card -->
-      <a href="codeigniter/index.html" class="quiz-card">
+      <!-- IT0049 - Midterm Card -->
+      <a href="codeigniter/index.html" class="quiz-card" data-quiz="web_systems">
         <div class="quiz-card-banner ci4-banner">
           <span class="banner-icon">🌐</span>
         </div>
         <div class="quiz-card-content">
-          <h3>Web System Technologies Midterm</h3>
+          <h3>IT0049 - Midterm</h3>
           <p>Comprehensive Web System Technologies exam reviewer. Covers CodeIgniter 4, MVC architecture, Routing, Validation, Sessions, and DB logic.</p>
           <div class="quiz-card-footer">
             <span class="q-count">100 Questions</span>
@@ -76,7 +76,7 @@
       </a>
 
       <!-- IT0204 Quiz Card -->
-      <a href="it0204/index.html" class="quiz-card">
+      <a href="it0204/index.html" class="quiz-card" data-quiz="it0204">
         <div class="quiz-card-banner it0204-banner">
           <span class="banner-icon">🛡️</span>
         </div>
@@ -109,7 +109,7 @@
     <div class="quiz-grid">
 
       <!-- Networking 2 Card (To Publish) -->
-      <div class="quiz-card disabled-card">
+      <a href="#" class="quiz-card" data-quiz="networking_2">
         <div class="quiz-card-banner ccst-banner">
           <span class="banner-icon">📡</span>
         </div>
@@ -118,13 +118,13 @@
           <p>Advanced routing, switching, VLANs, and network infrastructure concepts.</p>
           <div class="quiz-card-footer">
             <span class="q-count">Coming Soon</span>
-            <span class="btn-start">Unavailable</span>
+            <span class="btn-start">Start Quiz →</span>
           </div>
         </div>
-      </div>
+      </a>
 
       <!-- Physics 2 Card (To Publish) -->
-      <div class="quiz-card disabled-card">
+      <a href="#" class="quiz-card" data-quiz="physics_2">
         <div class="quiz-card-banner ci4-banner">
           <span class="banner-icon">⚡</span>
         </div>
@@ -133,13 +133,13 @@
           <p>Electricity, magnetism, optics, and wave phenomena exam reviewer.</p>
           <div class="quiz-card-footer">
             <span class="q-count">Coming Soon</span>
-            <span class="btn-start">Unavailable</span>
+            <span class="btn-start">Start Quiz →</span>
           </div>
         </div>
-      </div>
+      </a>
 
       <!-- Applied Operating System Card (To Publish) -->
-      <div class="quiz-card disabled-card">
+      <a href="#" class="quiz-card" data-quiz="applied_os">
         <div class="quiz-card-banner it0204-banner">
           <span class="banner-icon">💻</span>
         </div>
@@ -148,20 +148,58 @@
           <p>Process management, memory allocation, file systems, and OS administration.</p>
           <div class="quiz-card-footer">
             <span class="q-count">Coming Soon</span>
-            <span class="btn-start">Unavailable</span>
+            <span class="btn-start">Start Quiz →</span>
           </div>
         </div>
-      </div>
+      </a>
     </div>
   </main>
 
 
   <script>
+    /* =========================================================
+       EXAM STATUS SWITCHES (Set to "on" or "off")
+       ========================================================= */
+    const EXAM_SWITCHES = {
+      "IT0204": "on",
+      "IT0049 - Midterm": "on",
+      "CCST Networking": "on",
+      "Networking 2": "off",
+      "Physics 2": "off",
+      "Applied Operating System": "off"
+    };
+
+    function applyExamSwitches() {
+      // Map switch keys to data-quiz attributes
+      const mapping = {
+        "ccst": EXAM_SWITCHES["CCST Networking"],
+        "web_systems": EXAM_SWITCHES["IT0049 - Midterm"] || EXAM_SWITCHES["Web System Technologies"],
+        "it0204": EXAM_SWITCHES["IT0204"],
+        "networking_2": EXAM_SWITCHES["Networking 2"],
+        "physics_2": EXAM_SWITCHES["Physics 2"],
+        "applied_os": EXAM_SWITCHES["Applied Operating System"]
+      };
+
+      document.querySelectorAll('.quiz-card[data-quiz]').forEach(card => {
+        const quizKey = card.getAttribute('data-quiz');
+        const status = (mapping[quizKey] || 'on').toLowerCase().trim();
+        const isEnabled = status === 'on' || status === 'true' || status === 'active';
+        const startBtn = card.querySelector('.btn-start');
+
+        if (isEnabled) {
+          card.classList.remove('disabled-card');
+          if (startBtn) startBtn.textContent = 'Start Quiz →';
+        } else {
+          card.classList.add('disabled-card');
+          card.removeAttribute('href');
+          if (startBtn) startBtn.textContent = 'Unavailable';
+        }
+      });
+    }
+
+    applyExamSwitches();
+
     const VALID_HASHES = [
-      '6c7d6aecbb61ab1dff69c3f4ffa90c6bf1a2afdbc5b8da7cbf77f70d31dbc001', // ACS2026
-      '3b9cc1e67a8f08a70a151a79b98631f76f717755d3aa7f2d943ffb816f104e13', // AD2026
-      '12a7cff00a2d4279deddb037a9b9614e3277ea4af7d8003c1f218ae1a2c48001', // WC2026
-      'dbce42c01b147bf1288fe8c20fb02ff4cdb77951fe348cd6f45ea44a18793880', // EM2026
       '13ef0c436a851a1c594da8887487aa4251fabe8250c8774f76182cf08189c415'  // BLR2026
     ];
 
@@ -196,5 +234,6 @@
     });
   </script>
 
+  <script src="countdown.js"></script>
 </body>
 </html>

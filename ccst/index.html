@@ -30,7 +30,9 @@
   </div>
 
   <script>
-    const VALID_HASHES = ['9aeb1e0f2f78a09dbfd909fdf2cd1b16e0122c0253f3abac0b1d9183c32bb931'];
+    const VALID_HASHES = [
+      '7bb5706474311f73ef462cbb6f623b987056d208f5250a10925e48754e5d9870'  // finals2026
+    ];
 
     async function sha256(message) {
       const data = new TextEncoder().encode(message);
@@ -206,5 +208,6 @@
   <!-- Scripts -->
   <script src="questions.js"></script>
   <script src="app.js"></script>
+  <script src="../countdown.js"></script>
 </body>
 </html>
