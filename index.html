@@ -158,10 +158,11 @@
 
   <script>
     /* =========================================================
-       EXAM STATUS SWITCHES (Set to "on" or "off")
+       EXAM STATUS SWITCHES:
+       Options: "on" (active), "off" (unavailable), "done" (completed)
        ========================================================= */
     const EXAM_SWITCHES = {
-      "IT0204": "on",
+      "IT0204": "done",
       "IT0049 - Midterm": "on",
       "CCST Networking": "on",
       "Networking 2": "off",
@@ -183,14 +184,22 @@
       document.querySelectorAll('.quiz-card[data-quiz]').forEach(card => {
         const quizKey = card.getAttribute('data-quiz');
         const status = (mapping[quizKey] || 'on').toLowerCase().trim();
-        const isEnabled = status === 'on' || status === 'true' || status === 'active';
         const startBtn = card.querySelector('.btn-start');
+        const qCount = card.querySelector('.q-count');
 
-        if (isEnabled) {
-          card.classList.remove('disabled-card');
+        if (status === 'done') {
+          card.classList.add('disabled-card', 'done-card');
+          card.removeAttribute('href');
+          if (startBtn) startBtn.textContent = 'DONE ✓';
+          if (qCount && !qCount.textContent.includes('✓')) {
+            qCount.innerHTML = `✓ COMPLETED`;
+          }
+        } else if (status === 'on' || status === 'true' || status === 'active') {
+          card.classList.remove('disabled-card', 'done-card');
           if (startBtn) startBtn.textContent = 'Start Quiz →';
         } else {
           card.classList.add('disabled-card');
+          card.classList.remove('done-card');
           card.removeAttribute('href');
           if (startBtn) startBtn.textContent = 'Unavailable';
         }

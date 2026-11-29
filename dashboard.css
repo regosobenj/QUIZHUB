@@ -529,3 +529,21 @@ body:not(.authenticated) { overflow: hidden; }
 .status-done {
   color: rgba(255, 255, 255, 0.35);
 }
+
+/* Done / Completed Card State */
+.done-card {
+  opacity: 0.6;
+  border-style: dashed;
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.done-card .q-count {
+  border-color: rgba(255, 255, 255, 0.6);
+  color: #ffffff;
+}
+
+.done-card .btn-start {
+  background: transparent;
+  color: rgba(255, 255, 255, 0.85);
+  border: 1.5px dashed rgba(255, 255, 255, 0.55);
+}
