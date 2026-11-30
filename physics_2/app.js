@@ -507,20 +507,20 @@
       let displayExplanation = q.explanation;
       if (!displayExplanation) {
         if (q.type === 'multiple_choice' || q.type === 'true_false_group') {
-          displayExplanation = `The correct answer is ${q.correct_answers ? q.correct_answers.join(' and ') : 'shown above'}. Review the Networking 2 documentation for more details on this concept.`;
+          displayExplanation = `The correct answer is ${q.correct_answers ? q.correct_answers.join(' and ') : 'shown above'}. Review the Physics 2 exam material for more details.`;
         } else if (q.type === 'matching') {
-          displayExplanation = 'Match the terms correctly based on Networking 2 architecture.';
+          displayExplanation = 'Match the terms correctly based on Physics 2.';
         } else if (q.type === 'text_input') {
           displayExplanation = `The correct answer is: ${q.accepted_answers ? q.accepted_answers.join(' or ') : 'shown above'}.`;
         } else {
-          displayExplanation = 'Review Networking 2 documentation for details.';
+          displayExplanation = 'Review Physics 2 material for details.';
         }
       }
 
       html += `
         <div class="explanation-box">
           <div class="explanation-header">
-            <span>💡 Networking 2 Concept Explanation</span>
+            <span>💡 Physics 2 Explanation</span>
           </div>
           <div class="explanation-body">
             <p>${escapeHtml(displayExplanation)}</p>
@@ -1006,4 +1006,5 @@
   // Start
   init();
 })();
+
 
