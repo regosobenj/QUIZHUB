@@ -13,6 +13,38 @@
 </head>
 <body class="dark-theme">
 
+  <!-- Set Selector Modal -->
+  <div id="setSelectorOverlay" class="set-selector-overlay">
+    <div class="set-selector-modal">
+      <div class="set-selector-header">
+        <span class="set-selector-badge">NETWORKING 2</span>
+        <h2>Choose Exam Set</h2>
+        <p>Select which exam set you want to take.</p>
+      </div>
+      <div class="set-cards-grid">
+        <button id="btnSelectSet1" class="set-card">
+          <div class="set-card-top">
+            <span class="set-tag">SET 1</span>
+            <span class="set-count">627 Questions</span>
+          </div>
+          <h3>Networking 2 Core Bank</h3>
+          <p>Covers switching, VLANs, STP, EtherChannel, routing, DHCP, wireless, and network security.</p>
+          <span class="set-start">Start Set 1 →</span>
+        </button>
+
+        <button id="btnSelectSet2" class="set-card set-card-law">
+          <div class="set-card-top">
+            <span class="set-tag">SET 2</span>
+            <span class="set-count">209 Questions</span>
+          </div>
+          <h3>CCNA 2 SRWE Reviewer</h3>
+          <p>Course final + practice final + NetAcad final with 58 topology/CLI diagrams and command practice.</p>
+          <span class="set-start">Start Set 2 →</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
   <!-- VIP Login Gate -->
   <div id="loginOverlay" class="login-overlay">
     <div class="login-card">
@@ -204,6 +236,7 @@
 
   <!-- Scripts -->
   <script src="questions.js"></script>
+  <script src="questions_set2.js"></script>
   <script src="app.js"></script>
   <script src="../countdown.js"></script>
 </body>

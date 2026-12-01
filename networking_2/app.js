@@ -1,6 +1,7 @@
 // Cisco Networking 2 Review Certification Application Logic
 (function() {
-  const questions = window.NETWORKING_2_QUESTIONS || [];
+  let questions = window.NETWORKING_2_QUESTIONS || [];
+  let currentSet = 1;
   let currentIndex = 0;
   let studyMode = true; // true = Study Mode (immediate feedback), false = Exam Mode
   let userResponses = {}; // { qId: { answers: [], isCorrect: bool, submitted: bool } }
@@ -52,35 +53,31 @@
   }
 
 
-  function showSetSelector() {
-    if (typeof Swal === 'undefined') return;
-    Swal.fire({
-      title: 'Select Networking 2 Set',
-      html: `
-        <p style="margin-bottom: 1rem; color: var(--text-secondary);">Choose which question set you want to take:</p>
-        <div style="display:flex; flex-direction:column; gap:0.75rem;">
-          <button id="pickSet1" class="btn-primary" style="padding:0.75rem 1rem; font-size:1rem; cursor:pointer;">📘 Set 1: Networking 2 (627 Qs)</button>
-          <button id="pickSet2" class="btn-primary" style="padding:0.75rem 1rem; font-size:1rem; cursor:pointer;">📗 Set 2: CCNA 2 SRWE (209 Qs)</button>
-          <button id="pickAll" class="btn-secondary" style="padding:0.65rem 1rem; font-size:0.95rem; cursor:pointer;">📚 All Sets (836 Qs)</button>
-        </div>
-      `,
-      showConfirmButton: false,
-      allowOutsideClick: true,
-      didOpen: () => {
-        const applySet = (val, startIdx) => {
-          categoryFilter = val;
-          if (categoryFilterSelect) categoryFilterSelect.value = val;
-          currentIndex = startIdx;
-          renderGrid();
-          renderQuestion(currentIndex);
-          Swal.close();
-        };
-        document.getElementById('pickSet1')?.addEventListener('click', () => applySet('Networking 2', 0));
-        document.getElementById('pickSet2')?.addEventListener('click', () => applySet('Set 2: CCNA 2 SRWE', 627));
-        document.getElementById('pickAll')?.addEventListener('click', () => applySet('ALL', 0));
-      }
-    });
+  // Set Selector
+  const setSelectorOverlay = document.getElementById('setSelectorOverlay');
+  const btnSelectSet1 = document.getElementById('btnSelectSet1');
+  const btnSelectSet2 = document.getElementById('btnSelectSet2');
+
+  function startSet(setNum) {
+    currentSet = setNum;
+    questions = setNum === 2 ? (window.NETWORKING_2_QUESTIONS_SET2 || []) : (window.NETWORKING_2_QUESTIONS || []);
+    currentIndex = 0;
+    if (categoryFilterSelect) {
+      categoryFilter = 'ALL';
+      categoryFilterSelect.value = 'ALL';
+    }
+    if (setSelectorOverlay) {
+      setSelectorOverlay.classList.add('hidden');
+    }
+    const totalBadge = document.getElementById('totalBadge');
+    if (totalBadge) totalBadge.textContent = `${questions.length} Qs`;
+    renderGrid();
+    renderQuestion(currentIndex);
+    updateStats();
   }
+
+  if (btnSelectSet1) btnSelectSet1.addEventListener('click', () => startSet(1));
+  if (btnSelectSet2) btnSelectSet2.addEventListener('click', () => startSet(2));
 
   // Initialize
   function init() {
@@ -90,7 +87,6 @@
     renderGrid();
     renderQuestion(currentIndex);
     updateStats();
-    showSetSelector();
   }
 
   function setupEventListeners() {
@@ -988,7 +984,6 @@
     renderQuestion(currentIndex);
     renderGrid();
     updateStats();
-    showSetSelector();
   }
 
   function updateStats() {
