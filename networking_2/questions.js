@@ -9730,5 +9730,2571 @@ window.NETWORKING_2_QUESTIONS = [
     "correct_answers": [
       "True"
     ]
+  },
+  {
+    "id": "q628",
+    "page": 628,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator is using the router-on-a-stick method to configure inter-VLAN routing. Switch port Gi1/1 is used to connect to the router. Which command should be entered to prepare this port for the task?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Switch(config)# interface gigabitethernet 1/1 Switch(config-if)# switchport mode trunk"
+    ]
+  },
+  {
+    "id": "q629",
+    "page": 629,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. The configuration shows commands entered by a network administrator for inter-VLAN routing. However, host H1 cannot communicate with H2. Which part of the inter-VLAN configuration causes the problem?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "VLAN configuration"
+    ],
+    "image": "images/set2_q2_1.png"
+  },
+  {
+    "id": "q630",
+    "page": 630,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Inter-VLAN communication between VLAN 10, VLAN 20, and VLAN 30 is not successful. What is the problem?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The switch interface FastEthernet0/1 is configured as an access interface and should be configured as a trunk\ninterface."
+    ],
+    "image": "images/set2_q3_1.png"
+  },
+  {
+    "id": "q631",
+    "page": 631,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "An employee connects wirelessly to the company network using a cell phone. The employee then configures the cell phone to act as a wireless access point that will allow new employees to connect to the company network. Which type of security threat best describes this situation?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "rogue access point"
+    ]
+  },
+  {
+    "id": "q632",
+    "page": 632,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which combination of WLAN authentication and encryption is recommended as a best practice for home users?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "WPA2 and AES"
+    ]
+  },
+  {
+    "id": "q633",
+    "page": 633,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What are the two methods that a wireless NIC can use to discover an AP? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "transmitting a probe request\nreceiving a broadcast beacon frame"
+    ]
+  },
+  {
+    "id": "q634",
+    "page": 634,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What address and prefix length is used when configuring an IPv6 default static route?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "::/0"
+    ]
+  },
+  {
+    "id": "q635",
+    "page": 635,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Match the description with the routing table entries.",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Route source: D (EIGRP); destination: 10.3.0.0; metric: 21024000; administrative distance: 1; next hop:\n172.16.2.2; timestamp: 00:22:15."
+    ],
+    "image": "images/set2_q8_1.png"
+  },
+  {
+    "id": "q636",
+    "page": 636,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 172.18.109.152? Gateway of last resort is not set. 172.18.109.0/26 is variously subnetted, 7 subnets, 3 masks O 172.18.109.0/26 [110/10] via 172.18.32.1, 00:00:24, Serial0/0/0 O 172.18.109.64/26 [110/20] via 172.18.32.6, 00:00:56, Serial 0/0/1 O 172.18.109.128/26 [110/10] via 172.18.32.1, 00:00:24, Serial 0/0/0 C 172.18.109.192/27 is directly connected, GigabitEthernet0/0 L 172.18.109.193/27 is directly connected, GigabitEthernet0/0 C 172.18.109.224/27 is directly connected, GigabitEthernet0/1 L 172.18.109.225/27 is directly connected, GigabitEthernet0/1 172.18.32.0/24 is variably subnetted, 4 subnets, 2 masks C 172.18.32.0/30 is directly connected, Serial0/0/0 L 172.18.32.2/32 is directly connected, Serial0/0/0 C 172.18.32.4/30 is directly connected, Serial0/0/1 L 172.18.32.5/32 is directly connected, Serial0/0/1 S 172.18.33.0/26 [1/0] via 172.18.32.1, 00:00:24, Serial0/0/0 R1#",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Serial0/0/0"
+    ]
+  },
+  {
+    "id": "q637",
+    "page": 637,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Match the dynamic routing protocol component to the characteristic.",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Data structures: tables or databases in RAM. Routing protocol messages: exchange routing information and\nmaintain network information. Algorithm: finite steps for choosing the best path."
+    ]
+  },
+  {
+    "id": "q638",
+    "page": 638,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which statement describes the behavior of a switch when the MAC address table is full?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "It treats frames as unknown unicast and floods all incoming frames to all ports within the local VLAN."
+    ]
+  },
+  {
+    "id": "q639",
+    "page": 639,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which term describes the role of a Cisco switch in the 802.1X port- based access control?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "authenticator"
+    ]
+  },
+  {
+    "id": "q640",
+    "page": 640,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is a result of connecting two or more switches together?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The size of the broadcast domain is increased."
+    ]
+  },
+  {
+    "id": "q641",
+    "page": 641,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A small publishing company has a network design such that when a broadcast is sent on the LAN, 200 devices receive the transmitted broadcast. How can the network administrator reduce the number of devices that receive broadcast traffic?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Segment the LAN into smaller LANs and route between them."
+    ]
+  },
+  {
+    "id": "q642",
+    "page": 642,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. How is a frame sent from PCA forwarded to PCC if the MAC address table on switch SW1 is empty?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "SW1 floods the frame on all ports on SW1, excluding the port through which the frame entered the switch."
+    ],
+    "image": "images/set2_q15_1.png"
+  },
+  {
+    "id": "q643",
+    "page": 643,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What are two switch characteristics that could help alleviate network congestion? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "fast internal switching\nlarge frame buffers"
+    ]
+  },
+  {
+    "id": "q644",
+    "page": 644,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network engineer is configuring a LAN with a redundant first hop to make better use of the available network resources. Which protocol should the engineer implement?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "GLBP"
+    ]
+  },
+  {
+    "id": "q645",
+    "page": 645,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Match the FHRP protocols to the appropriate description.",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "GLBP: Cisco gateway redundancy with load sharing. HSRP: Cisco active/standby gateway redundancy.\nVRRP: open-standard master/backup virtual gateway redundancy."
+    ]
+  },
+  {
+    "id": "q646",
+    "page": 646,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "After sticky learning of MAC addresses is enabled, what action is needed to prevent dynamically learned MAC addresses from being lost in the event that an associated interface goes down?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Copy the running configuration to the startup configuration."
+    ]
+  },
+  {
+    "id": "q647",
+    "page": 647,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A small coffee shop is offering free Wi-Fi to customers. The network includes a wireless router and a DSL modem that is connected to the local phone company. What method is typically used to configure the connection to the phone company?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Set the WAN connection in the wireless router as a DHCP client."
+    ]
+  },
+  {
+    "id": "q648",
+    "page": 648,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Match the purpose with its DHCP message type.",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "DHCPDISCOVER: locate available servers. DHCPOFFER: propose a lease. DHCPREQUEST: identify the\nselected server and lease. DHCPACK: confirm a successful lease. DHCPNAK: reject an invalid lease request."
+    ]
+  },
+  {
+    "id": "q649",
+    "page": 649,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Match the spanning-tree feature with the protocol type.",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "STP: original IEEE 802.1D. PVST+: Cisco per-VLAN implementation of 802.1D. RSTP: IEEE 802.1w, faster\nconvergence. Rapid PVST+: Cisco per-VLAN implementation of 802.1w. MSTP: IEEE standard that groups\nVLANs into fewer spanning-tree instances. MST: Cisco implementation of MSTP."
+    ]
+  },
+  {
+    "id": "q650",
+    "page": 650,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is an advantage of PVST+?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "PVST+ optimizes performance on the network through load sharing."
+    ]
+  },
+  {
+    "id": "q651",
+    "page": 651,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which problem is evident if the show ip interface command shows that the interface is down and the line protocol is down?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "A cable has not been attached to the port."
+    ]
+  },
+  {
+    "id": "q652",
+    "page": 652,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A technician is configuring a new Cisco 2960 switch. What is the effect of issuing the BranchSw(config)#interface VLAN88 command?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "It enters configuration mode for a switch virtual interface."
+    ]
+  },
+  {
+    "id": "q653",
+    "page": 653,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "In what situation would a Layer 2 switch have an IP address configured?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "when the Layer 2 switch needs to be remotely managed"
+    ]
+  },
+  {
+    "id": "q654",
+    "page": 654,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which command would create a valid IPv6 default route?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "ipv6 route ::/0 2001:db8:acad:2::a"
+    ]
+  },
+  {
+    "id": "q655",
+    "page": 655,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. The routing table for R2 is as follows: Gateway of last resort is not set 10.0.0.0/30 is subnetted, 2 subnets C 10.0.0.0 is directly connected, Serial0/0/0 C 10.0.0.4 is directly connected, Serial0/0/1 192.168.10.0/26 is subnetted, 3 subnets S 192.168.10.0 is directly connected, Serial0/0/0 C 192.168.10.64 is directly connected, FastEthernet0/0 S 192.168.10.128 [1/0] via 10.0.0.6 What will router R2 do with a packet destined for 192.168.10.129?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "send the packet out interface Serial0/0/1"
+    ],
+    "image": "images/set2_q28_1.png"
+  },
+  {
+    "id": "q656",
+    "page": 656,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Router R1 has an OSPF neighbor relationship with the ISP router over the 192.168.0.32 network. The 192.168.0.36 network link should serve as a backup when the OSPF link goes down. The floating static route command ip route 0.0.0.0 0.0.0.0 S0/0/1 100 was issued on R1 and now traffic is using the backup link even when the OSPF link is up and functioning. Which change should be made to the static route command so that traffic will only use the OSPF link when it is up?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Change the administrative distance to 120."
+    ],
+    "image": "images/set2_q29_1.png"
+  },
+  {
+    "id": "q657",
+    "page": 657,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A junior technician was adding a route to a LAN router. A traceroute to a device on the new network revealed a wrong path and unreachable status. What should be done or checked?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Check the configuration of the exit interface on the new static route."
+    ]
+  },
+  {
+    "id": "q658",
+    "page": 658,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. When a packet arrives on interface Serial0/0/0 on R1, with a destination IP address of PC1, which two events occur? (Choose two)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Router R1 will forward the packet out Gig0/1.\nRouter R1 will de-encapsulate the packet and encapsulate it in an Ethernet frame."
+    ],
+    "image": "images/set2_q31_1.png"
+  },
+  {
+    "id": "q659",
+    "page": 659,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. How was the host route 2001:DB8:CAFE:4::1/128 installed in the routing table?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The route was manually entered by an administrator."
+    ],
+    "image": "images/set2_q32_1.png"
+  },
+  {
+    "id": "q660",
+    "page": 660,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which command will start the process to bundle two physical interfaces to create an EtherChannel group via LACP?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "interface range GigabitEthernet 0/4 - 5"
+    ]
+  },
+  {
+    "id": "q661",
+    "page": 661,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Based on the command output shown, what is the status of the EtherChannel?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The EtherChannel is in use and functional as indicated by the SU and P flags in the command output."
+    ],
+    "image": "images/set2_q34_1.png"
+  },
+  {
+    "id": "q662",
+    "page": 662,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. DLS1 is connected to another switch, DLS2, via a trunk link. A host that is connected to DLS1 is not able to communicate to a host that is connected to DLS2, even though they are both in VLAN 99. Which command should be added to Fa0/1 on DLS1 to correct the problem?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "switchport trunk native vlan 66"
+    ],
+    "image": "images/set2_q35_1.png"
+  },
+  {
+    "id": "q663",
+    "page": 663,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which type of traffic is designed for a native VLAN?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "untagged"
+    ]
+  },
+  {
+    "id": "q664",
+    "page": 664,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. PC-A and PC-B are both in VLAN 60. PC-A is unable to communicate with PC-B. What is the problem?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The VLAN that is used by PC-A is not in the list of allowed VLANs on the trunk."
+    ],
+    "image": "images/set2_q37_1.png"
+  },
+  {
+    "id": "q665",
+    "page": 665,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Match the DTP mode with its function.",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Dynamic auto: passive trunk negotiation; trunks with trunk or desirable neighbors. Dynamic desirable: actively\nnegotiates a trunk. Trunk: permanent trunk mode. Nonegotiate: disables DTP negotiation; configure the link\nmode manually."
+    ]
+  },
+  {
+    "id": "q666",
+    "page": 666,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What type of VLAN is configured specifically for network traffic such as SSH, Telnet, HTTPS, HTTP, and SNMP?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "management VLAN"
+    ]
+  },
+  {
+    "id": "q667",
+    "page": 667,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. The users on the LAN network of R1 cannot receive an IPv6 address from the configured stateful DHCPv6 server. What is missing from the stateful DHCPv6 configuration on router R1?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The FA0/0 interface is missing the command that informs the clients to use stateful DHCPv6."
+    ],
+    "image": "images/set2_q40_1.png"
+  },
+  {
+    "id": "q668",
+    "page": 668,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator is implementing DHCPv6 for the company. The administrator configures a router to send RA messages with M flag as 1 by using the interface command ipv6 nd managed-config-flag. What effect will this configuration have on the operation of the clients?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "ipv6 nd managed-config-flag\nClients must use all configuration information that is provided by a DHCPv6 server."
+    ]
+  },
+  {
+    "id": "q669",
+    "page": 669,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. A network administrator is troubleshooting a problem with EtherChannel. What command was used to produce the exhibited output?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "show interfaces fastethernet 0/11 etherchannel"
+    ],
+    "image": "images/set2_q42_1.png"
+  },
+  {
+    "id": "q670",
+    "page": 670,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. The administrator wants to enable port security on an interface on switch S1, but the command was rejected. Which conclusion can be drawn?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The interface must be initially configured with the switchport mode access command."
+    ],
+    "image": "images/set2_q43_1.png"
+  },
+  {
+    "id": "q671",
+    "page": 671,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "On which port should Dynamic ARP Inspection (DAI) be configured on a switch?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "an uplink port to another switch"
+    ]
+  },
+  {
+    "id": "q672",
+    "page": 672,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. A network administrator is configuring DAI on switch SW1. What is the result of entering the exhibited commands?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "DAI will validate only the destination MAC addresses."
+    ],
+    "image": "images/set2_q45_1.png"
+  },
+  {
+    "id": "q673",
+    "page": 673,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which Cisco solution helps prevent ARP spoofing and ARP poisoning attacks?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Dynamic ARP Inspection"
+    ]
+  },
+  {
+    "id": "q674",
+    "page": 674,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is the reason for disabling SSID broadcasting and changing the default SSID on a wireless access point?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Wireless clients must then have the SSID manually configured to connect to the wireless network."
+    ]
+  },
+  {
+    "id": "q675",
+    "page": 675,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What are two characteristics of Cisco Express Forwarding (CEF)? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "This is the fastest forwarding mechanism on Cisco routers and multilayer switches.\nPackets are forwarded based on information in the FIB and an adjacency table."
+    ]
+  },
+  {
+    "id": "q676",
+    "page": 676,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator of a college is configuring WLAN security with WPA2 Enterprise authentication. Which server is required when deploying this type of authentication?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "RADIUS"
+    ]
+  },
+  {
+    "id": "q677",
+    "page": 677,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is a potential issue when using the WLC to upgrade and deploy the latest firmware image to all APs?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Users will not be able to use the WLAN."
+    ]
+  },
+  {
+    "id": "q678",
+    "page": 678,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator is configuring a WLC to provide WLAN access to users in an office building. When testing the newly created WLAN, the administrator does not see the SSID from a wireless device. What is a possible cause?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The new WLAN needs to be enabled."
+    ]
+  },
+  {
+    "id": "q679",
+    "page": 679,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is the best way to prevent a VLAN hopping attack?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Disable trunk negotiation for trunk ports and statically set nontrunk ports as access ports."
+    ]
+  },
+  {
+    "id": "q680",
+    "page": 680,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "An administrator has configured a DHCPv4 relay router and issued these commands: Router(config)# interface g0/0 Router(config-if)# ip address 10.0.1.1 255.255.255.0 Router(config-if)# no shutdown Router(config-if)# exit Router(config)# ip dhcp pool RELAY Router(dhcp-config)# end The clients are not receiving IP parameters from the DHCPv4 server. What is a possible cause?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The ip helper-address command is missing."
+    ]
+  },
+  {
+    "id": "q681",
+    "page": 681,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Consider the following command: ip route 192.168.10.0 255.255.255.0 10.10.10.2 5 What does the 5 at the end of the command signify?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "administrative distance"
+    ]
+  },
+  {
+    "id": "q682",
+    "page": 682,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which three components are combined to form a bridge ID? (Choose three.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "extended system ID\nbridge priority\nMAC address"
+    ]
+  },
+  {
+    "id": "q683",
+    "page": 683,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. What will router R1 do with a packet that has a destination IPv6 address of 2001:db8:cafe:5::1?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "forward the packet out Serial0/0/0"
+    ],
+    "image": "images/set2_q56_1.png"
+  },
+  {
+    "id": "q684",
+    "page": 684,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Currently router R1 uses an EIGRP route learned from Branch2 to reach the 10.10.0.0/16 network. Which floating static route would create a backup route to the 10.10.0.0/16 network in the event that the link between R1 and Branch2 goes down?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "ip route 10.10.0.0 255.255.0.0 209.165.200.225 100"
+    ],
+    "image": "images/set2_q57_1.png"
+  },
+  {
+    "id": "q685",
+    "page": 685,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. R1 was configured with the static route command ip route 209.165.200.224 255.255.255.224 S0/0/0 and consequently users on network 172.16.0.0/16 are unable to reach resources on the Internet. How should this static route be changed to allow user traffic from the LAN to reach the Internet? CCNA 2 v7 Switching Routing and Wireless Essentials-Version-Final-Answers-3",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Change the destination network and mask to 0.0.0.0 0.0.0.0"
+    ],
+    "image": "images/set2_q58_1.png"
+  },
+  {
+    "id": "q686",
+    "page": 686,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which option shows a correctly configured IPv4 default static route?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "ip route 0.0.0.0 0.0.0.0 S0/0/0"
+    ]
+  },
+  {
+    "id": "q687",
+    "page": 687,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Which static route command can be entered on R1 to forward traffic to the LAN connected to R2? CCNA 2 v7 Switching Routing and Wireless Essentials-Version-Final-Answers-5",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "ipv6 route 2001:db8:12:10::/64 S0/0/1 fe80::2"
+    ],
+    "image": "images/set2_q60_1.png"
+  },
+  {
+    "id": "q688",
+    "page": 688,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is a method to launch a VLAN hopping attack?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "introducing a rogue switch and enabling trunking"
+    ]
+  },
+  {
+    "id": "q689",
+    "page": 689,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A cybersecurity analyst is using the macof tool to evaluate configurations of switches deployed in the backbone network of an organization. Which type of LAN attack is the analyst targeting during this evaluation?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "MAC address table overflow"
+    ]
+  },
+  {
+    "id": "q690",
+    "page": 690,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. A network administrator is configuring a router as a DHCPv6 server. The administrator issues a show ipv6 dhcp pool command to verify the configuration. Which statement explains the reason that the number of active clients is 0?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The state is not maintained by the DHCPv6 server under stateless DHCPv6 operation."
+    ],
+    "image": "images/set2_q63_1.png"
+  },
+  {
+    "id": "q691",
+    "page": 691,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. A network administrator configured routers R1 and R2 as part of HSRP group 1. After the routers have been reloaded, a user on Host1 complained of lack of connectivity to the Internet The network administrator issued the show standby brief command on both routers to verify the HSRP operations. In addition, the administrator observed the ARP table on Host1. Which entry should be seen in the ARP table on Host1 in order to gain connectivity to the Internet?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "the virtual IP address and the virtual MAC address for the HSRP group 1"
+    ],
+    "image": "images/set2_q64_1.png"
+  },
+  {
+    "id": "q692",
+    "page": 692,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Match the forwarding characteristic to its type.",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Cut-through: begins forwarding after reading the destination MAC address; low latency; may forward invalid\nframes. Store-and-forward: receives the entire frame and checks for errors; forwards valid frames."
+    ],
+    "image": "images/set2_q65_1.png"
+  },
+  {
+    "id": "q693",
+    "page": 693,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which statement is correct about how a Layer 2 switch determines how to forward frames?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Frame forwarding decisions are based on MAC address and port mappings in the CAM table."
+    ]
+  },
+  {
+    "id": "q694",
+    "page": 694,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which statement describes a result after multiple Cisco LAN switches are interconnected?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The broadcast domain expands to all switches."
+    ]
+  },
+  {
+    "id": "q695",
+    "page": 695,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Match the link state to the interface and protocol status.",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Layer 1 problem: down/down. Layer 2 problem: up/down. Disabled: administratively down. Operational: up/up."
+    ],
+    "image": "images/set2_q68_1.png"
+  },
+  {
+    "id": "q696",
+    "page": 696,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "An administrator is trying to remove configurations from a switch. After using the command erase startup-config and reloading the switch, the administrator finds that VLANs 10 and 100 still exist on the switch. Why were these VLANs not removed?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Because these VLANs are stored in a file that is called vlan.dat that is located in flash memory, this file must\nbe manually deleted."
+    ]
+  },
+  {
+    "id": "q697",
+    "page": 697,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Match the description to the correct VLAN type.",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Data VLAN: user-generated traffic. Default VLAN: initial port membership. Management VLAN: switch\nmanagement access using an IP address. Native VLAN: untagged traffic across an 802.1Q trunk."
+    ],
+    "image": "images/set2_q70_1.png"
+  },
+  {
+    "id": "q698",
+    "page": 698,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. A network administrator has connected two switches together using EtherChannel technology. If STP is running, what will be the end result?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "STP will block one of the redundant links."
+    ],
+    "image": "images/set2_q71_1.png"
+  },
+  {
+    "id": "q699",
+    "page": 699,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is a secure configuration option for remote access to a network device?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Configure SSH."
+    ]
+  },
+  {
+    "id": "q700",
+    "page": 700,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which wireless encryption method is the most secure?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "WPA2 with AES"
+    ]
+  },
+  {
+    "id": "q701",
+    "page": 701,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "After attaching four PCs to the switch ports, configuring the SSID and setting authentication properties for a small office network, a technician successfully tests the connectivity of all PCs that are connected to the switch and WLAN. A firewall is then configured on the device prior to connecting it to the Internet. What type of network device includes all of the described features?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "wireless router"
+    ]
+  },
+  {
+    "id": "q702",
+    "page": 702,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Host A has sent a packet to host B. What will be the source MAC and IP addresses on the packet when it arrives at host B? CCNA 2 v7 Switching Routing and Wireless Essentials-Version-Final-Answers-21",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Source MAC: 00E0.FE91.7799 Source IP: 10.1.1.10"
+    ],
+    "image": "images/set2_q75_1.png"
+  },
+  {
+    "id": "q703",
+    "page": 703,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. In addition to static routes directing traffic to networks 10.10.0.0/16 and 10.20.0.0/16, Router HQ is also configured with the following command: ip route 0.0.0.0 0.0.0.0 serial 0/1/1 What is the purpose of this command? CCNA 2 v7 Switching Routing and Wireless Essentials-Version-Final-Answers-23",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Packets with a destination network that is not 10.10.0.0/16 or is not 10.20.0.0/16 or is not a directly connected\nnetwork will be forwarded to the Internet."
+    ],
+    "image": "images/set2_q76_1.png"
+  },
+  {
+    "id": "q704",
+    "page": 704,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What protocol or technology disables redundant paths to eliminate Layer 2 loops?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "STP"
+    ]
+  },
+  {
+    "id": "q705",
+    "page": 705,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Based on the exhibited configuration and output, why is VLAN 99 missing? CCNA 2 v7 Switching Routing and Wireless Essentials-Version-Final-Answers-25",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "because VLAN 99 has not yet been created"
+    ],
+    "image": "images/set2_q78_1.png"
+  },
+  {
+    "id": "q706",
+    "page": 706,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which two VTP modes allow for the creation, modification, and deletion of VLANs on the local switch? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "server\ntransparent"
+    ]
+  },
+  {
+    "id": "q707",
+    "page": 707,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which three steps should be taken before moving a Cisco switch to a new VTP management domain? (Choose three.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Configure the switch with the name of the new management domain.\nSelect the correct VTP mode and version.\nReboot the switch."
+    ]
+  },
+  {
+    "id": "q708",
+    "page": 708,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator is preparing the implementation of Rapid PVST+ on a production network. How are the Rapid PVST+ link types determined on the switch interfaces?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Link types are determined automatically."
+    ]
+  },
+  {
+    "id": "q709",
+    "page": 709,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. All the displayed switches are Cisco 2960 switches with the same default priority and operating at the same bandwidth. Which three ports will be STP designated ports? (Choose three.) CCNA 2 v7 Switching Routing and Wireless Essentials-Version-Final-Answers-29",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "fa0/13\nfa0/10\nfa0/21"
+    ],
+    "image": "images/set2_q82_1.png"
+  },
+  {
+    "id": "q710",
+    "page": 710,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "How will a router handle static routing differently if Cisco Express Forwarding is disabled?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Ethernet multiaccess interfaces will require fully specified static routes to avoid routing inconsistencies."
+    ]
+  },
+  {
+    "id": "q711",
+    "page": 711,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Compared with dynamic routes, what are two advantages of using static routes on a router? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "They improve network security.\nThey use fewer router resources."
+    ]
+  },
+  {
+    "id": "q712",
+    "page": 712,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Which route was configured as a static route to a specific network using the next-hop address?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "S 10.17.2.0/24 [1/0] via 10.16.2.2"
+    ],
+    "image": "images/set2_q85_1.png"
+  },
+  {
+    "id": "q713",
+    "page": 713,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is the effect of entering the spanning-tree portfast configuration command on a switch?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "It enables portfast on a specific switch interface."
+    ]
+  },
+  {
+    "id": "q714",
+    "page": 714,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is the IPv6 prefix that is used for link-local addresses?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "FE80::/10"
+    ]
+  },
+  {
+    "id": "q715",
+    "page": 715,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which two statements are characteristics of routed ports on a multilayer switch? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "In a switched network, they are mostly configured between switches at the core and distribution layers.\nThey are not associated with a particular VLAN."
+    ]
+  },
+  {
+    "id": "q716",
+    "page": 716,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Successful inter-VLAN routing has been operating on a network with multiple VLANs across multiple switches for some time. When an inter- switch trunk link fails and Spanning Tree Protocol brings up a backup trunk link, it is reported that hosts on two VLANs can access some, but not all the network resources that could be accessed previously. Hosts on all other VLANS do not have this problem. What is the most likely cause of this problem?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The allowed VLANs on the backup link were not configured correctly."
+    ]
+  },
+  {
+    "id": "q717",
+    "page": 717,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What action takes place when a frame entering a switch has a multicast destination MAC address?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The switch will forward the frame out all ports except the incoming port."
+    ]
+  },
+  {
+    "id": "q718",
+    "page": 718,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Select the three PAgP channel establishment modes. (Choose three.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "auto\ndesirable\non"
+    ]
+  },
+  {
+    "id": "q719",
+    "page": 719,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A static route has been configured on a router. However, the destination network no longer exists. What should an administrator do to remove the static route from the routing table?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Remove the route using the no ip route command."
+    ]
+  },
+  {
+    "id": "q720",
+    "page": 720,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. What can be concluded about the configuration shown on R1?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "R1 is configured as a DHCPv4 relay agent."
+    ],
+    "image": "images/set2_q93_1.png"
+  },
+  {
+    "id": "q721",
+    "page": 721,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Match the step to each switch boot sequence description.",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "1. Execute POST. 2. Load the boot loader. 3. Initialize the CPU. 4. Initialize flash. 5. Locate and load Cisco\nIOS."
+    ],
+    "image": "images/set2_q94_1.png"
+  },
+  {
+    "id": "q722",
+    "page": 722,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. R1 has been configured as shown. However, PC1 is not able to receive an IPv4 address. What is the problem?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The ip helper-address command was applied on the wrong interface."
+    ],
+    "image": "images/set2_q95_1.png"
+  },
+  {
+    "id": "q723",
+    "page": 723,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What two default wireless router settings can affect network security? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The SSID is broadcast.\nA well-known administrator password is set."
+    ]
+  },
+  {
+    "id": "q724",
+    "page": 724,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is the common term given to SNMP log messages that are generated by network devices and sent to the SNMP server?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "traps"
+    ]
+  },
+  {
+    "id": "q725",
+    "page": 725,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator is adding a new WLAN on a Cisco 3500 series WLC. Which tab should the administrator use to create a new VLAN interface to be used for the new WLAN?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "CONTROLLER"
+    ]
+  },
+  {
+    "id": "q726",
+    "page": 726,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator is configuring a WLAN. Why would the administrator change the default DHCP IPv4 addresses on an AP?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "to reduce outsiders intercepting data or accessing the wireless network by using a well-known address range"
+    ]
+  },
+  {
+    "id": "q727",
+    "page": 727,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which two functions are performed by a WLC when using split media access control (MAC)? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "frame translation to other protocols\nassociation and re-association of roaming clients"
+    ]
+  },
+  {
+    "id": "q728",
+    "page": 728,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "On what switch ports should BPDU guard be enabled to enhance STP stability?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "all PortFast-enabled ports"
+    ]
+  },
+  {
+    "id": "q729",
+    "page": 729,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which network attack is mitigated by enabling BPDU guard?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "rogue switches on a network"
+    ]
+  },
+  {
+    "id": "q730",
+    "page": 730,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Why is DHCP snooping required when using the Dynamic ARP Inspection feature?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "It uses the MAC-address-to-IP-address binding database to validate an ARP packet."
+    ]
+  },
+  {
+    "id": "q731",
+    "page": 731,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. What is the metric to forward a data packet with the IPv6 destination address 2001:DB8:ACAD:E:240:BFF:FED4:9DD2?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "2682112"
+    ],
+    "image": "images/set2_q104_1.png"
+  },
+  {
+    "id": "q732",
+    "page": 732,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator is configuring a new Cisco switch for remote management access. Which three items must be configured on the switch for the task? (Choose three.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "IP address\nvty lines\ndefault gateway"
+    ]
+  },
+  {
+    "id": "q733",
+    "page": 733,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Which statement shown in the output allows router R1 to respond to stateless DHCPv6 requests?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "ipv6 nd other-config-flag"
+    ],
+    "image": "images/set2_q106_1.png"
+  },
+  {
+    "id": "q734",
+    "page": 734,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. A Layer 3 switch routes for three VLANs and connects to a router for Internet connectivity. Which two configurations would be applied to the switch? (Choose two.) CCNA-2-v7-exam-answers-57",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "(config)# interface gigabitethernet 1/1 (config-if)# no switchport (config-if)# ip address 192.168.1.2\n255.255.255.252\n(config)# ip routing"
+    ],
+    "image": "images/set2_q107_1.png"
+  },
+  {
+    "id": "q735",
+    "page": 735,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A technician is troubleshooting a slow WLAN and decides to use the split-the-traffic approach. Which two parameters would have to be configured to do this? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Configure the 5 GHz band for streaming multimedia and time sensitive traffic.\nConfigure the 2.4 GHz band for basic internet traffic that is not time sensitive."
+    ]
+  },
+  {
+    "id": "q736",
+    "page": 736,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A company has just switched to a new ISP. The ISP has completed and checked the connection from its site to the company. However, employees at the company are not able to access the internet. What should be done or checked?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Ensure that the old default route has been removed from the company edge routers."
+    ]
+  },
+  {
+    "id": "q737",
+    "page": 737,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which information does a switch use to populate the MAC address table?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "the source MAC address and the incoming port"
+    ]
+  },
+  {
+    "id": "q738",
+    "page": 738,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. A network administrator is reviewing the configuration of switch S1. Which protocol has been implemented to group multiple physical ports into one logical link?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "PAgP"
+    ],
+    "image": "images/set2_q111_1.png"
+  },
+  {
+    "id": "q739",
+    "page": 739,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which type of static route is configured with a greater administrative distance to provide a backup route to a route learned from a dynamic routing protocol?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "floating static route"
+    ]
+  },
+  {
+    "id": "q740",
+    "page": 740,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What action takes place when a frame entering a switch has a unicast destination MAC address appearing in the MAC address table?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The switch forwards the frame out of the specified port."
+    ]
+  },
+  {
+    "id": "q741",
+    "page": 741,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "The exhibit shows two PCs called PC A and PC B, two routes called R1 and R2, and two switches. PC A has the address 172.16.1.1/24 and is connected to a switch and into an interface on R1 that has the IP address 172.16.1.254. PC B has the address 172.16.2.1/24 and is connected to a switch that is connected to another interface on R1 with the IP address 172.16.2.254. The serial interface on R1 has the address 172.16.3.1 and is connected to the serial interface on R2 that has the address 172.16.3.2/24. R2 is connected to the internet cloud. Which command will create a static route on R2 in order to reach PC B?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "R2(config)# ip route 172.16.2.0 255.255.255.0 172.16.3.1"
+    ],
+    "image": "images/set2_q114_1.png"
+  },
+  {
+    "id": "q742",
+    "page": 742,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What protocol or technology allows data to transmit over redundant switch links?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "EtherChannel"
+    ]
+  },
+  {
+    "id": "q743",
+    "page": 743,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Which three hosts will receive ARP requests from host A, assuming that port Fa0/4 on both switches is configured to carry traffic for multiple VLANs? (Choose three.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "host C\nhost D\nhost F"
+    ],
+    "image": "images/set2_q116_1.png"
+  },
+  {
+    "id": "q744",
+    "page": 744,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. The network administrator configures both switches as displayed. However, host C is unable to ping host D and host E is unable to ping host F. What action should the administrator take to enable this communication?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Configure either trunk port in the dynamic desirable mode."
+    ],
+    "image": "images/set2_q117_1.png"
+  },
+  {
+    "id": "q745",
+    "page": 745,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is the effect of entering the shutdown configuration command on a switch?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "It disables an unused port."
+    ]
+  },
+  {
+    "id": "q746",
+    "page": 746,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What would be the primary reason an attacker would launch a MAC address overflow attack?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "so that the attacker can see frames that are destined for other hosts"
+    ]
+  },
+  {
+    "id": "q747",
+    "page": 747,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "During the AAA process, when will authorization be implemented?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Immediately after successful authentication against an AAA data source"
+    ]
+  },
+  {
+    "id": "q748",
+    "page": 748,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A company security policy requires that all MAC addressing be dynamically learned and added to both the MAC address table and the running configuration on each switch. Which port security configuration will accomplish this?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "sticky secure MAC addresses"
+    ]
+  },
+  {
+    "id": "q749",
+    "page": 749,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which three Wi-Fi standards operate in the 2.4GHz range of frequencies? (Choose three.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "802.11b\n802.11g\n802.11n"
+    ]
+  },
+  {
+    "id": "q750",
+    "page": 750,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "To obtain an overview of the spanning tree status of a switched network, a network engineer issues the show spanning-tree command on a switch. Which two items of information will this command display? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The root bridge BID.\nThe role of the ports in all VLANs."
+    ]
+  },
+  {
+    "id": "q751",
+    "page": 751,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Which trunk link will not forward any traffic after the root bridge election process is complete?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Trunk2"
+    ],
+    "image": "images/set2_q124_1.png"
+  },
+  {
+    "id": "q752",
+    "page": 752,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which method of IPv6 prefix assignment relies on the prefix contained in RA messages?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "SLAAC"
+    ]
+  },
+  {
+    "id": "q753",
+    "page": 753,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which two protocols are used to provide server-based AAA authentication? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "TACACS+\nRADIUS"
+    ]
+  },
+  {
+    "id": "q754",
+    "page": 754,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator is configuring a WLAN. Why would the administrator disable the broadcast feature for the SSID?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "to eliminate outsiders scanning for available SSIDs in the area"
+    ]
+  },
+  {
+    "id": "q755",
+    "page": 755,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which mitigation technique would prevent rogue servers from providing false IP configuration parameters to clients?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "turning on DHCP snooping"
+    ]
+  },
+  {
+    "id": "q756",
+    "page": 756,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator configures the port security feature on a switch. The security policy specifies that each access port should allow up to two MAC addresses. When the maximum number of MAC addresses is reached, a frame with the unknown source MAC address is dropped and a notification is sent to the syslog server. Which security violation mode should be configured for each access port?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "restrict"
+    ]
+  },
+  {
+    "id": "q757",
+    "page": 757,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What protocol or technology defines a group of routers, one of them defined as active and another one as standby?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "HSRP"
+    ]
+  },
+  {
+    "id": "q758",
+    "page": 758,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. After attempting to enter the configuration that is shown in router RTA, an administrator receives an error and users on VLAN 20 report that they are unable to reach users on VLAN 30. What is causing the problem?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "RTA is using the same subnet for VLAN 20 and VLAN 30."
+    ],
+    "image": "images/set2_q131_1.png"
+  },
+  {
+    "id": "q759",
+    "page": 759,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which three pairs of trunking modes will establish a functional trunk link between two Cisco switches? (Choose three.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "dynamic desirable - trunk dynamic desirable - dynamic desirable dynamic desirable - dynamic auto"
+    ]
+  },
+  {
+    "id": "q760",
+    "page": 760,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A technician is configuring a router for a small company with multiple WLANs and doesn’t need the complexity of a dynamic routing protocol. What should be done or checked?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Create static routes to all internal networks and a default route to the internet."
+    ]
+  },
+  {
+    "id": "q761",
+    "page": 761,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A company is deploying a wireless network in the distribution facility in a Boston suburb. The warehouse is quite large and it requires multiple access points to be used. Because some of the company devices still operate at 2.4GHz, the network administrator decides to deploy the 802.11g standard. Which channel assignments on the multiple access points will make sure that the wireless channels are not overlapping?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "channels 1, 6, and 11"
+    ]
+  },
+  {
+    "id": "q762",
+    "page": 762,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator of a small advertising company is configuring WLAN security by using the WPA2 PSK method. Which credential do office users need in order to connect their laptops to the WLAN?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "a key that matches the key on the AP"
+    ]
+  },
+  {
+    "id": "q763",
+    "page": 763,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. What are the possible port roles for ports A, B, C, and D in this RSTP-enabled network?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "alternate, designated, root, root"
+    ],
+    "image": "images/set2_q136_1.png"
+  },
+  {
+    "id": "q764",
+    "page": 764,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Which static route would an IT technician enter to create a backup route to the 172.16.1.0 network that is only used if the primary RIP learned route fails?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "ip route 172.16.1.0 255.255.255.0 s0/0/0 121"
+    ],
+    "image": "images/set2_q137_1.png"
+  },
+  {
+    "id": "q765",
+    "page": 765,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What mitigation plan is best for thwarting a DoS attack that is creating a MAC address table overflow?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Enable port security."
+    ]
+  },
+  {
+    "id": "q766",
+    "page": 766,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network engineer is troubleshooting a newly deployed wireless network that is using the latest 802.11 standards. When users access high bandwidth services such as streaming video, the wireless network performance is poor. To improve performance the network engineer decides to configure a 5 Ghz frequency band SSID and train users to use that SSID for streaming media services. Why might this solution improve the wireless network performance for that type of service?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The 5 GHz band has more channels and is less crowded than the 2.4 GHz band, which makes it more suited\nto streaming multimedia."
+    ]
+  },
+  {
+    "id": "q767",
+    "page": 767,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which DHCPv4 message will a client send to accept an IPv4 address that is offered by a DHCP server?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "broadcast DHCPREQUEST"
+    ]
+  },
+  {
+    "id": "q768",
+    "page": 768,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Which destination MAC address is used when frames are sent from the workstation to the default gateway?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "MAC address of the virtual router"
+    ],
+    "image": "images/set2_q141_1.png"
+  },
+  {
+    "id": "q769",
+    "page": 769,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "After a host has generated an IPv6 address by using the DHCPv6 or SLAAC process, how does the host verify that the address is unique and therefore usable?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The host sends an ICMPv6 neighbor solicitation message to the DHCP or SLAAC-learned address and if no\nneighbor advertisement is returned, the address is considered unique."
+    ]
+  },
+  {
+    "id": "q770",
+    "page": 770,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which protocol adds security to remote connections?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "SSH"
+    ]
+  },
+  {
+    "id": "q771",
+    "page": 771,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. A network administrator is verifying the configuration of inter-VLAN routing. Users complain that PC2 cannot communicate with PC1. Based on the output, what is the possible cause of the problem?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The encapsulation dot1Q 5 command contains the wrong VLAN."
+    ],
+    "image": "images/set2_q144_1.png"
+  },
+  {
+    "id": "q772",
+    "page": 772,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. A network administrator is configuring inter-VLAN routing on a network. For now, only one VLAN is being used, but more will be added soon. What is the missing parameter that is shown as the highlighted question mark in the graphic?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "It identifies the VLAN number."
+    ],
+    "image": "images/set2_q145_1.png"
+  },
+  {
+    "id": "q773",
+    "page": 773,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Match each DHCP message type with its description.",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "DHCPDISCOVER: client searches for servers. DHCPOFFER: server offers a lease. DHCPREQUEST: client\nrequests the selected lease. DHCPACK: server confirms the lease. DHCPNAK: server rejects a request."
+    ],
+    "image": "images/set2_q146_1.png"
+  },
+  {
+    "id": "q774",
+    "page": 774,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What network attack seeks to create a DoS for clients by preventing them from being able to obtain a DHCP lease?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "DHCP starvation"
+    ]
+  },
+  {
+    "id": "q775",
+    "page": 775,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. If the IP addresses of the default gateway router and the DNS server are correct, what is the configuration problem?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The IP address of the default gateway router is not contained in the excluded address list."
+    ],
+    "image": "images/set2_q148_1.png"
+  },
+  {
+    "id": "q776",
+    "page": 776,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. A network administrator has added a new subnet to the network and needs hosts on that subnet to receive IPv4 addresses from the DHCPv4 server. What two commands will allow hosts on the new subnet to receive addresses from the DHCP4 server? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "R1(config-if)# ip helper-address 10.2.0.250\nR1(config)# interface G0/0"
+    ],
+    "image": "images/set2_q149_1.png"
+  },
+  {
+    "id": "q777",
+    "page": 777,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What protocol or technology uses source IP to destination IP as a load-balancing mechanism?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "EtherChannel"
+    ]
+  },
+  {
+    "id": "q778",
+    "page": 778,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What protocol should be disabled to help mitigate VLAN attacks?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "DTP"
+    ]
+  },
+  {
+    "id": "q779",
+    "page": 779,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What protocol or technology requires switches to be in server mode or client mode?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "VTP"
+    ]
+  },
+  {
+    "id": "q780",
+    "page": 780,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What are two reasons a network administrator would segment a network with a Layer 2 switch? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "to enhance user bandwidth\nto isolate traffic between segments"
+    ]
+  },
+  {
+    "id": "q781",
+    "page": 781,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What command will enable a router to begin sending messages that allow it to configure a link-local address without using an IPv6 DHCP server?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "the ipv6 unicast-routing command"
+    ]
+  },
+  {
+    "id": "q782",
+    "page": 782,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator is using the router-on-a-stick model to configure a switch and a router for inter-VLAN routing. What configuration should be made on the switch port that connects to the router?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Configure the port as an 802.1q trunk port."
+    ]
+  },
+  {
+    "id": "q783",
+    "page": 783,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What are three techniques for mitigating VLAN attacks? (Choose three.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Enable trunking manually\nDisable DTP.\nSet the native VLAN to an unused VLAN."
+    ]
+  },
+  {
+    "id": "q784",
+    "page": 784,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Match the DHCP message types to the order of the DHCPv4 process.",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "1. DHCPDISCOVER. 2. DHCPOFFER. 3. DHCPREQUEST. 4. DHCPACK."
+    ],
+    "image": "images/set2_q157_1.png"
+  },
+  {
+    "id": "q785",
+    "page": 785,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "In which situation would a technician use the show interfaces switch command?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "when packets are being dropped from a particular directly attached host"
+    ]
+  },
+  {
+    "id": "q786",
+    "page": 786,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is a drawback of the local database method of securing device access that can be solved by using AAA with centralized servers?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "User accounts must be configured locally on each device, which is an unscalable authentication solution."
+    ]
+  },
+  {
+    "id": "q787",
+    "page": 787,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What action does a DHCPv4 client take if it receives more than one DHCPOFFER from multiple DHCP servers?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "It sends a DHCPREQUEST that identifies which lease offer the client is accepting."
+    ]
+  },
+  {
+    "id": "q788",
+    "page": 788,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. The network administrator is configuring the port security feature on switch SWC. The administrator issued the command show port-security interface fa 0/2 to verify the configuration. What can be concluded from the output that is shown? (Choose three.) Switching, Routing, and Wireless Essentials ( Version 7.00) - SRWE Final Exam",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "This port is currently up.\nSecurity violations will cause this port to shut down immediately.\nThe switch port mode for this interface is access mode."
+    ],
+    "image": "images/set2_q161_1.png"
+  },
+  {
+    "id": "q789",
+    "page": 789,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What method of wireless authentication is dependent on a RADIUS authentication server?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "WPA2 Enterprise"
+    ]
+  },
+  {
+    "id": "q790",
+    "page": 790,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator has found a user sending a double-tagged 802.1Q frame to a switch. What is the best solution to prevent this type of attack?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The VLANs for user access ports should be different VLANs than any native VLANs used on trunk ports."
+    ]
+  },
+  {
+    "id": "q791",
+    "page": 791,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Which two conclusions can be drawn from the output? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The EtherChannel is down.\nThe port channel ID is 2."
+    ],
+    "image": "images/set2_q164_1.png"
+  },
+  {
+    "id": "q792",
+    "page": 792,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Match the step number to the sequence of stages that occur during the HSRP failover process.",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "1. The forwarding router fails. 2. The standby router stops receiving hello messages. 3. The standby router\nassumes the forwarding role using the virtual gateway IP and MAC addresses."
+    ],
+    "image": "images/set2_q165_1.png"
+  },
+  {
+    "id": "q793",
+    "page": 793,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "On a Cisco 3504 WLC Summary page ( Advanced > Summary ), which tab allows a network administrator to configure a particular WLAN with a WPA2 policy?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "WLANs"
+    ]
+  },
+  {
+    "id": "q794",
+    "page": 794,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. A network engineer is configuring IPv6 routing on the network. Which command issued on router HQ will configure a default route to the Internet to forward packets to an IPv6 destination network that is not listed in the routing table?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "ipv6 route ::/0 serial 0/1/1"
+    ]
+  },
+  {
+    "id": "q795",
+    "page": 795,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Users are complaining of sporadic access to the internet every afternoon. What should be done or checked?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Check the statistics on the default route for oversaturation."
+    ]
+  },
+  {
+    "id": "q796",
+    "page": 796,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What action takes place when the source MAC address of a frame entering a switch appears in the MAC address table associated with a different port?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The switch replaces the old entry and uses the more current port."
+    ]
+  },
+  {
+    "id": "q797",
+    "page": 797,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator is configuring a WLAN. Why would the administrator use a WLAN controller?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "to facilitate group configuration and management of multiple WLANs through a WLC"
+    ]
+  },
+  {
+    "id": "q798",
+    "page": 798,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A new Layer 3 switch is connected to a router and is being configured for interVLAN routing. What are three of the five steps required for the configuration? (Choose three.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Case 7 (NEW):\ncreating SVI interfaces\nenabling IP routing\nassigning ports to VLANs\nCase 1:\nentering \"no switchport\" on the port connected to the router\nassigning ports to VLANs\nenabling IP routing\nCase 2:\nassigning ports to VLANs\ncreating SVI interfaces\ncreating VLANs\nCase 3:\nassigning ports to VLANs\nenabling IP routing\nentering \"no switchport\" on the port connected to the router\nCase 4:\nenabling IP routing\nassigning ports to VLANs\ncreating SVI interfaces\nCase 5:\nassigning ports to VLANs\nenabling IP routing\ncreating SVI interfaces\nCase 6:\nenabling IP routing\nentering \"no switchport\" on the port connected to the router\nassigning ports to VLANs"
+    ]
+  },
+  {
+    "id": "q799",
+    "page": 799,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which three statements accurately describe duplex and speed settings on Cisco 2960 switches? (Choose three.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "An autonegotiation failure can result in connectivity issues.\nWhen the speed is set to 1000 Mb/s, the switch ports will operate in full-duplex mode.\nThe duplex and speed settings of each switch port can be manually configured."
+    ]
+  },
+  {
+    "id": "q800",
+    "page": 800,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. A network administrator configures R1 for inter- VLAN routing between VLAN 10 and VLAN 20. However, the devices in VLAN 10 and VLAN 20 cannot communicate. Based on the configuration in the exhibit, what is a possible cause for the problem?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The encapsulation is misconfigured on a subinterface."
+    ],
+    "image": "images/set2_q173_1.png"
+  },
+  {
+    "id": "q801",
+    "page": 801,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator uses the spanning-tree portfast bpduguard default global configuration command to enable BPDU guard on a switch. However, BPDU guard is not activated on all access ports. What is the cause of the issue?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "PortFast is not configured on all access ports."
+    ]
+  },
+  {
+    "id": "q802",
+    "page": 802,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which two types of spanning tree protocols can cause suboptimal traffic flows because they assume only one spanning-tree instance for the entire bridged network? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "RSTP\nSTP"
+    ]
+  },
+  {
+    "id": "q803",
+    "page": 803,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. A network administrator is configuring the router R1 for IPv6 address assignment. Based on the partial configuration, which IPv6 global unicast address assignment scheme does the administrator intend to implement?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "stateful"
+    ],
+    "image": "images/set2_q176_1.png"
+  },
+  {
+    "id": "q804",
+    "page": 804,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A WLAN engineer deploys a WLC and five wireless APs using the CAPWAP protocol with the DTLS feature to secure the control plane of the network devices. While testing the wireless network, the WLAN engineer notices that data traffic is being exchanged between the WLC and the APs in plain-text and is not being encrypted. What is the most likely reason for this?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Although DTLS is enabled by default to secure the CAPWAP control channel, it is disabled by default for the\ndata channel."
+    ]
+  },
+  {
+    "id": "q805",
+    "page": 805,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A new switch is to be added to an existing network in a remote office. The network administrator does not want the technicians in the remote office to be able to add new VLANs to the switch, but the switch should receive VLAN updates from the VTP domain. Which two steps must be performed to configure VTP on the new switch to meet these conditions? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Configure the new switch as a VTP client.\nConfigure the existing VTP domain name on the new switch."
+    ]
+  },
+  {
+    "id": "q806",
+    "page": 806,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. Consider that the main power has just been restored. PC3 issues a broadcast IPv4 DHCP request. To which port will SW1 forward this request?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "to Fa0/1, Fa0/2, and Fa0/3 only"
+    ],
+    "image": "images/set2_q179_1.png"
+  },
+  {
+    "id": "q807",
+    "page": 807,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What action takes place when the source MAC address of a frame entering a switch is not in the MAC address table?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The switch adds the MAC address and incoming port number to the table.\nCase 2:\nThe switch adds the MAC address and incoming port number to the table."
+    ]
+  },
+  {
+    "id": "q808",
+    "page": 808,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Employees are unable to connect to servers on one of the internal networks. What should be done or checked?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Use the \"show ip interface brief\" command to see if an interface is down."
+    ]
+  },
+  {
+    "id": "q809",
+    "page": 809,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is the effect of entering the ip dhcp snooping configuration command on a switch?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "It enables DHCP snooping globally on a switch."
+    ]
+  },
+  {
+    "id": "q810",
+    "page": 810,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "An administrator notices that large numbers of packets are being dropped on one of the branch routers. What should be done or checked?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Check the routing table for a missing static route."
+    ]
+  },
+  {
+    "id": "q811",
+    "page": 811,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Branch users were able to access a site in the morning but have had no connectivity with the site since lunch time. What should be done or checked?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Verify that the static route to the server is present in the routing table."
+    ]
+  },
+  {
+    "id": "q812",
+    "page": 812,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is the effect of entering the switchport port-security configuration command on a switch?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "It enables port security on an interface."
+    ]
+  },
+  {
+    "id": "q813",
+    "page": 813,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator is configuring a WLAN. Why would the administrator use multiple lightweight APs?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "to facilitate group configuration and management of multiple WLANs through a WLC"
+    ]
+  },
+  {
+    "id": "q814",
+    "page": 814,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator is configuring a WLAN. Why would the administrator use RADIUS servers on the network?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "to restrict access to the WLAN by authorized, authenticated users only"
+    ]
+  },
+  {
+    "id": "q815",
+    "page": 815,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is the effect of entering the switchport mode access configuration command on a switch?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "It disables DTP on a non-trunking interface."
+    ]
+  },
+  {
+    "id": "q816",
+    "page": 816,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator has configured a router for stateless DHCPv6 operation. However, users report that workstations are not receiving DNS server information. Which two router configuration lines should be verified to ensure that stateless DHCPv6 service is properly configured? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "ipv6 dhcp pool\nThe dns-server line is included in the ipv6 dhcp pool section.\nThe ipv6 nd other-config-flag is entered for the interface that faces the LAN segment. ipv6 dhcp pool ipv6 nd\nmanaged-config-flag"
+    ]
+  },
+  {
+    "id": "q817",
+    "page": 817,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Refer to the exhibit. An administrator is attempting to install an IPv6 static route on router R1 to reach the network attached to router R2. After the static route command is entered, connectivity to the network is still failing. What error has been made in the static route configuration?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The interface is incorrect."
+    ],
+    "image": "images/set2_q190_1.png"
+  },
+  {
+    "id": "q818",
+    "page": 818,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What action takes place when a frame entering a switch has a unicast destination MAC address that is not in the MAC address table?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The switch will forward the frame out all ports except the incoming port."
+    ]
+  },
+  {
+    "id": "q819",
+    "page": 819,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is the effect of entering the ip arp inspection vlan 10 configuration command on a switch?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "It enables DAI on specific switch interfaces previously configured with DHCP snooping."
+    ]
+  },
+  {
+    "id": "q820",
+    "page": 820,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What protocol or technology manages trunk negotiations between switches?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "DTP"
+    ]
+  },
+  {
+    "id": "q821",
+    "page": 821,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A network administrator is configuring a WLAN. Why would the administrator apply WPA2 with AES to the WLAN?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "to provide privacy and integrity to wireless traffic by using encryption"
+    ]
+  },
+  {
+    "id": "q822",
+    "page": 822,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Users on a LAN are unable to get to a company web server but are able to get elsewhere. What should be done or checked?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "Verify that the static route to the server is present in the routing table."
+    ]
+  },
+  {
+    "id": "q823",
+    "page": 823,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What IPv6 prefix is designed for link-local communication?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "fe80::/10"
+    ]
+  },
+  {
+    "id": "q824",
+    "page": 824,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is the effect of entering the ip dhcp snooping limit rate 6 configuration command on a switch?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "ip dhcp snooping limit rate 6\nIt restricts the number of discovery messages, per second, to be received on the interface."
+    ]
+  },
+  {
+    "id": "q825",
+    "page": 825,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is the effect of entering the ip arp inspection validate src-mac configuration command on a switch?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "It checks the source L2 address in the Ethernet header against the sender L2 address in the ARP body."
+    ]
+  },
+  {
+    "id": "q826",
+    "page": 826,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What protocol or technology is a Cisco proprietary protocol that is automatically enabled on 2960 switches?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "DTP"
+    ]
+  },
+  {
+    "id": "q827",
+    "page": 827,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What protocol or technology uses a standby router to assume packet- forwarding responsibility if the active router fails?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "HSRP"
+    ]
+  },
+  {
+    "id": "q828",
+    "page": 828,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What is the effect of entering the show ip dhcp snooping binding configuration command on a switch?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "It displays the IP-to-MAC address associations for switch interfaces."
+    ]
+  },
+  {
+    "id": "q829",
+    "page": 829,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What action takes place when the source MAC address of a frame entering a switch is in the MAC address table?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "The switch updates the refresh timer for the entry."
+    ]
+  },
+  {
+    "id": "q830",
+    "page": 830,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What defines a host route on a Cisco router?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "An IPv4 static host route configuration uses a destination IP address of a specific device and a /32 subnet\nmask."
+    ]
+  },
+  {
+    "id": "q831",
+    "page": 831,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "What else is required when configuring an IPv6 static route using a next-hop link-local address?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "interface number and type"
+    ]
+  },
+  {
+    "id": "q832",
+    "page": 832,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A technician is configuring a wireless network for a small business using a SOHO wireless router. Which two authentication methods are used, if the router is configured with WPA2? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "personal\nenterprise"
+    ]
+  },
+  {
+    "id": "q833",
+    "page": 833,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which mitigation technique would prevent rogue servers from providing false IPv6 configuration parameters to clients?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "enabling DHCPv6 Guard"
+    ]
+  },
+  {
+    "id": "q834",
+    "page": 834,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "A PC has sent an RS message to an IPv6 router attached to the same network. Which two pieces of information will the router send to the client? (Choose two.)",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "prefix length\nprefix"
+    ]
+  },
+  {
+    "id": "q835",
+    "page": 835,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "While attending a conference, participants are using laptops for network connectivity. When a guest speaker attempts to connect to the network, the laptop fails to display any available wireless networks. The access point must be operating in which mode?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "active"
+    ]
+  },
+  {
+    "id": "q836",
+    "page": 836,
+    "category": "Set 2: CCNA 2 SRWE",
+    "type": "text_input",
+    "question": "Which three components are combined to form a bridge ID?",
+    "options": [],
+    "correct_answers": [],
+    "accepted_answers": [
+      "extended system ID\nbridge priority\nMAC address"
+    ]
   }
 ];
