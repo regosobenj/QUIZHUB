@@ -9750,10 +9750,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. The configuration shows commands entered by a network administrator for inter-VLAN routing. However, host H1 cannot communicate with H2. Which part of the inter-VLAN configuration causes the problem?",
     "options": [
-      "access mode instead of trunk mode",
-      "default VLAN",
+      "CONTROLLER",
       "VLAN configuration",
-      "native VLAN mismatch"
+      "Serial0/0/0",
+      "GLBP"
     ],
     "correct_answers": [
       "VLAN configuration"
@@ -9767,10 +9767,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. Inter-VLAN communication between VLAN 10, VLAN 20, and VLAN 30 is not successful. What is the problem?",
     "options": [
-      "access mode instead of trunk mode",
-      "native VLAN mismatch",
+      "DTP",
       "The switch interface FastEthernet0/1 is configured as an access interface and should be configured as a trunk\ninterface.",
-      "voice VLAN"
+      "WPA2 and AES",
+      "SLAAC"
     ],
     "correct_answers": [
       "The switch interface FastEthernet0/1 is configured as an access interface and should be configured as a trunk\ninterface."
@@ -9784,10 +9784,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "An employee connects wirelessly to the company network using a cell phone. The employee then configures the cell phone to act as a wireless access point that will allow new employees to connect to the company network. Which type of security threat best describes this situation?",
     "options": [
-      "WPA2 Enterprise",
-      "RADIUS",
-      "WEP",
-      "rogue access point"
+      "administrative distance",
+      "rogue access point",
+      "EtherChannel",
+      "Dynamic ARP Inspection"
     ],
     "correct_answers": [
       "rogue access point"
@@ -9800,10 +9800,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which combination of WLAN authentication and encryption is recommended as a best practice for home users?",
     "options": [
-      "5 GHz band",
-      "rogue access point",
-      "WPA2 and AES",
-      "CAPWAP"
+      "WPA3 and AES",
+      "WPA2 Enterprise",
+      "WPA2 Personal",
+      "WPA2 and AES"
     ],
     "correct_answers": [
       "WPA2 and AES"
@@ -9816,10 +9816,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What are the two methods that a wireless NIC can use to discover an AP? (Choose two.)",
     "options": [
-      "TKIP",
-      "2.4 GHz band",
-      "evil twin",
-      "transmitting a probe request\nreceiving a broadcast beacon frame"
+      "Serial0/0/0",
+      "VLAN configuration",
+      "transmitting a probe request\nreceiving a broadcast beacon frame",
+      "PAgP"
     ],
     "correct_answers": [
       "transmitting a probe request\nreceiving a broadcast beacon frame"
@@ -9832,10 +9832,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What address and prefix length is used when configuring an IPv6 default static route?",
     "options": [
-      "DHCPNAK",
+      "2001:DB8::/32",
+      "FC00::/7",
       "::/0",
-      "DHCPREQUEST",
-      "DHCP starvation"
+      "FE80::/10"
     ],
     "correct_answers": [
       "::/0"
@@ -9848,10 +9848,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. Match the description with the routing table entries.",
     "options": [
+      "broadcast DHCPREQUEST",
       "Route source: D (EIGRP); destination: 10.3.0.0; metric: 21024000; administrative distance: 1; next hop:\n172.16.2.2; timestamp: 00:22:15.",
-      "FE80::/10",
-      "next-hop IP address",
-      "Serial0/0/0"
+      "HSRP",
+      "WPA2 Enterprise"
     ],
     "correct_answers": [
       "Route source: D (EIGRP); destination: 10.3.0.0; metric: 21024000; administrative distance: 1; next hop:\n172.16.2.2; timestamp: 00:22:15."
@@ -9865,10 +9865,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. Which interface will be the exit interface to forward a data packet that has the destination IP address 172.18.109.152? Gateway of last resort is not set. 172.18.109.0/26 is variously subnetted, 7 subnets, 3 masks O 172.18.109.0/26 [110/10] via 172.18.32.1, 00:00:24, Serial0/0/0 O 172.18.109.64/26 [110/20] via 172.18.32.6, 00:00:56, Serial 0/0/1 O 172.18.109.128/26 [110/10] via 172.18.32.1, 00:00:24, Serial 0/0/0 C 172.18.109.192/27 is directly connected, GigabitEthernet0/0 L 172.18.109.193/27 is directly connected, GigabitEthernet0/0 C 172.18.109.224/27 is directly connected, GigabitEthernet0/1 L 172.18.109.225/27 is directly connected, GigabitEthernet0/1 172.18.32.0/24 is variably subnetted, 4 subnets, 2 masks C 172.18.32.0/30 is directly connected, Serial0/0/0 L 172.18.32.2/32 is directly connected, Serial0/0/0 C 172.18.32.4/30 is directly connected, Serial0/0/1 L 172.18.32.5/32 is directly connected, Serial0/0/1 S 172.18.33.0/26 [1/0] via 172.18.32.1, 00:00:24, Serial0/0/0 R1#",
     "options": [
-      "GigabitEthernet0/0",
+      "FastEthernet0/1",
       "GigabitEthernet0/1",
-      "administrative distance",
-      "Serial0/0/0"
+      "Serial0/0/0",
+      "FastEthernet0/0"
     ],
     "correct_answers": [
       "Serial0/0/0"
@@ -9881,10 +9881,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Match the dynamic routing protocol component to the characteristic.",
     "options": [
-      "GigabitEthernet0/0",
       "Data structures: tables or databases in RAM. Routing protocol messages: exchange routing information and\nmaintain network information. Algorithm: finite steps for choosing the best path.",
-      "GigabitEthernet0/1",
-      "default static route"
+      "VLAN configuration",
+      "turning on DHCP snooping",
+      "DTP"
     ],
     "correct_answers": [
       "Data structures: tables or databases in RAM. Routing protocol messages: exchange routing information and\nmaintain network information. Algorithm: finite steps for choosing the best path."
@@ -9897,10 +9897,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which statement describes the behavior of a switch when the MAC address table is full?",
     "options": [
-      "The switch forwards the frame out all ports except the incoming port.",
-      "It treats frames as unknown unicast and floods all incoming frames to all ports within the local VLAN.",
-      "The collision domain is expanded.",
-      "The size of the broadcast domain is increased."
+      "when packets are being dropped from a particular directly attached host",
+      "the source MAC address and the incoming port",
+      "It disables an unused port.",
+      "It treats frames as unknown unicast and floods all incoming frames to all ports within the local VLAN."
     ],
     "correct_answers": [
       "It treats frames as unknown unicast and floods all incoming frames to all ports within the local VLAN."
@@ -9913,10 +9913,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which term describes the role of a Cisco switch in the 802.1X port- based access control?",
     "options": [
+      "enabling DHCPv6 Guard",
+      "GLBP",
       "authenticator",
-      "protect",
-      "Root guard",
-      "Dynamic ARP Inspection"
+      "DHCP starvation"
     ],
     "correct_answers": [
       "authenticator"
@@ -9929,10 +9929,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is a result of connecting two or more switches together?",
     "options": [
-      "The size of the broadcast domain is increased.",
-      "The switch drops the frame.",
-      "The switch adds the MAC address and incoming port number to the table.",
-      "The switch forwards the frame out of the specified port."
+      "Configure either trunk port in the dynamic desirable mode.",
+      "Ensure that the old default route has been removed from the company edge routers.",
+      "It disables DTP on a non-trunking interface.",
+      "The size of the broadcast domain is increased."
     ],
     "correct_answers": [
       "The size of the broadcast domain is increased."
@@ -9945,10 +9945,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A small publishing company has a network design such that when a broadcast is sent on the LAN, 200 devices receive the transmitted broadcast. How can the network administrator reduce the number of devices that receive broadcast traffic?",
     "options": [
-      "The switch forwards the frame out all ports except the incoming port.",
-      "Segment the LAN into smaller LANs and route between them.",
-      "The collision domain is expanded.",
-      "The size of the broadcast domain is increased."
+      "Configure either trunk port in the dynamic desirable mode.",
+      "The switch will forward the frame out all ports except the incoming port.",
+      "Ensure that the old default route has been removed from the company edge routers.",
+      "Segment the LAN into smaller LANs and route between them."
     ],
     "correct_answers": [
       "Segment the LAN into smaller LANs and route between them."
@@ -9961,10 +9961,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. How is a frame sent from PCA forwarded to PCC if the MAC address table on switch SW1 is empty?",
     "options": [
-      "The switch forwards the frame out of the specified port.",
+      "It treats frames as unknown unicast and floods all incoming frames to all ports within the local VLAN.",
       "SW1 floods the frame on all ports on SW1, excluding the port through which the frame entered the switch.",
-      "The size of the broadcast domain is increased.",
-      "The switch updates the refresh timer for the entry."
+      "The switch updates the refresh timer for the entry.",
+      "the source MAC address and the incoming port"
     ],
     "correct_answers": [
       "SW1 floods the frame on all ports on SW1, excluding the port through which the frame entered the switch."
@@ -9978,10 +9978,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What are two switch characteristics that could help alleviate network congestion? (Choose two.)",
     "options": [
-      "The switch adds the MAC address and incoming port number to the table.",
-      "The switch forwards the frame out all ports except the incoming port.",
       "fast internal switching\nlarge frame buffers",
-      "The size of the broadcast domain is increased."
+      "SSH",
+      "CONTROLLER",
+      "fe80::/10"
     ],
     "correct_answers": [
       "fast internal switching\nlarge frame buffers"
@@ -9995,9 +9995,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "A network engineer is configuring a LAN with a redundant first hop to make better use of the available network resources. Which protocol should the engineer implement?",
     "options": [
       "GLBP",
+      "TACACS+",
       "PVST+",
-      "VRRP",
-      "EIGRP"
+      "VRRP"
     ],
     "correct_answers": [
       "GLBP"
@@ -10010,10 +10010,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Match the FHRP protocols to the appropriate description.",
     "options": [
+      "WPA2 and AES",
+      "VLAN configuration",
       "GLBP: Cisco gateway redundancy with load sharing. HSRP: Cisco active/standby gateway redundancy.\nVRRP: open-standard master/backup virtual gateway redundancy.",
-      "WEP",
-      "5 GHz band",
-      "channels 1, 6, and 11"
+      "management VLAN"
     ],
     "correct_answers": [
       "GLBP: Cisco gateway redundancy with load sharing. HSRP: Cisco active/standby gateway redundancy.\nVRRP: open-standard master/backup virtual gateway redundancy."
@@ -10027,9 +10027,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "After sticky learning of MAC addresses is enabled, what action is needed to prevent dynamically learned MAC addresses from being lost in the event that an associated interface goes down?",
     "options": [
       "Copy the running configuration to the startup configuration.",
-      "The collision domain is expanded.",
-      "The switch adds the MAC address and incoming port number to the table.",
-      "The switch forwards the frame out of the specified port."
+      "It enables portfast on a specific switch interface.",
+      "the source MAC address and the incoming port",
+      "The switch updates the refresh timer for the entry."
     ],
     "correct_answers": [
       "Copy the running configuration to the startup configuration."
@@ -10058,10 +10058,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Match the purpose with its DHCP message type.",
     "options": [
-      "stateless DHCPv6",
-      "DHCPDISCOVER: locate available servers. DHCPOFFER: propose a lease. DHCPREQUEST: identify the\nselected server and lease. DHCPACK: confirm a successful lease. DHCPNAK: reject an invalid lease request.",
-      "DHCPv6 Guard",
-      "DHCP snooping"
+      "DTP",
+      "VLAN configuration",
+      "GLBP",
+      "DHCPDISCOVER: locate available servers. DHCPOFFER: propose a lease. DHCPREQUEST: identify the\nselected server and lease. DHCPACK: confirm a successful lease. DHCPNAK: reject an invalid lease request."
     ],
     "correct_answers": [
       "DHCPDISCOVER: locate available servers. DHCPOFFER: propose a lease. DHCPREQUEST: identify the\nselected server and lease. DHCPACK: confirm a successful lease. DHCPNAK: reject an invalid lease request."
@@ -10074,10 +10074,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Match the spanning-tree feature with the protocol type.",
     "options": [
-      "The switch forwards the frame out of the specified port.",
-      "The switch drops the frame.",
-      "The switch updates the refresh timer for the entry.",
-      "STP: original IEEE 802.1D. PVST+: Cisco per-VLAN implementation of 802.1D. RSTP: IEEE 802.1w, faster\nconvergence. Rapid PVST+: Cisco per-VLAN implementation of 802.1w. MSTP: IEEE standard that groups\nVLANs into fewer spanning-tree instances. MST: Cisco implementation of MSTP."
+      "HSRP",
+      "authenticator",
+      "STP: original IEEE 802.1D. PVST+: Cisco per-VLAN implementation of 802.1D. RSTP: IEEE 802.1w, faster\nconvergence. Rapid PVST+: Cisco per-VLAN implementation of 802.1w. MSTP: IEEE standard that groups\nVLANs into fewer spanning-tree instances. MST: Cisco implementation of MSTP.",
+      "VLAN configuration"
     ],
     "correct_answers": [
       "STP: original IEEE 802.1D. PVST+: Cisco per-VLAN implementation of 802.1D. RSTP: IEEE 802.1w, faster\nconvergence. Rapid PVST+: Cisco per-VLAN implementation of 802.1w. MSTP: IEEE standard that groups\nVLANs into fewer spanning-tree instances. MST: Cisco implementation of MSTP."
@@ -10090,10 +10090,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is an advantage of PVST+?",
     "options": [
-      "EIGRP",
-      "PAgP",
-      "VTP",
-      "PVST+ optimizes performance on the network through load sharing."
+      "S 10.17.2.0/24 [1/0] via 10.16.2.2",
+      "SW1 floods the frame on all ports on SW1, excluding the port through which the frame entered the switch.",
+      "PVST+ optimizes performance on the network through load sharing.",
+      "The broadcast domain expands to all switches."
     ],
     "correct_answers": [
       "PVST+ optimizes performance on the network through load sharing."
@@ -10106,10 +10106,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which problem is evident if the show ip interface command shows that the interface is down and the line protocol is down?",
     "options": [
-      "TACACS+",
+      "The switch will forward the frame out all ports except the incoming port.",
       "A cable has not been attached to the port.",
-      "Telnet",
-      "RIPv2"
+      "SW1 floods the frame on all ports on SW1, excluding the port through which the frame entered the switch.",
+      "It uses the MAC-address-to-IP-address binding database to validate an ARP packet."
     ],
     "correct_answers": [
       "A cable has not been attached to the port."
@@ -10122,10 +10122,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A technician is configuring a new Cisco 2960 switch. What is the effect of issuing the BranchSw(config)#interface VLAN88 command?",
     "options": [
-      "allowed VLAN list",
-      "native VLAN mismatch",
-      "It enters configuration mode for a switch virtual interface.",
-      "voice VLAN"
+      "introducing a rogue switch and enabling trunking",
+      "The allowed VLANs on the backup link were not configured correctly.",
+      "dynamic desirable - trunk dynamic desirable - dynamic desirable dynamic desirable - dynamic auto",
+      "It enters configuration mode for a switch virtual interface."
     ],
     "correct_answers": [
       "It enters configuration mode for a switch virtual interface."
@@ -10138,10 +10138,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "In what situation would a Layer 2 switch have an IP address configured?",
     "options": [
-      "The collision domain is expanded.",
-      "The switch updates the refresh timer for the entry.",
-      "The switch forwards the frame out of the specified port.",
-      "when the Layer 2 switch needs to be remotely managed"
+      "It disables DTP on a non-trunking interface.",
+      "when packets are being dropped from a particular directly attached host",
+      "when the Layer 2 switch needs to be remotely managed",
+      "Configure either trunk port in the dynamic desirable mode."
     ],
     "correct_answers": [
       "when the Layer 2 switch needs to be remotely managed"
@@ -10166,10 +10166,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. The routing table for R2 is as follows: Gateway of last resort is not set 10.0.0.0/30 is subnetted, 2 subnets C 10.0.0.0 is directly connected, Serial0/0/0 C 10.0.0.4 is directly connected, Serial0/0/1 192.168.10.0/26 is subnetted, 3 subnets S 192.168.10.0 is directly connected, Serial0/0/0 C 192.168.10.64 is directly connected, FastEthernet0/0 S 192.168.10.128 [1/0] via 10.0.0.6 What will router R2 do with a packet destined for 192.168.10.129?",
     "options": [
-      "FE80::/10",
-      "GigabitEthernet0/0",
-      "exit interface",
-      "send the packet out interface Serial0/0/1"
+      "Remove the route using the no ip route command.",
+      "send the packet out interface Serial0/0/1",
+      "Check the configuration of the exit interface on the new static route.",
+      "S 10.17.2.0/24 [1/0] via 10.16.2.2"
     ],
     "correct_answers": [
       "send the packet out interface Serial0/0/1"
@@ -10183,10 +10183,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. Router R1 has an OSPF neighbor relationship with the ISP router over the 192.168.0.32 network. The 192.168.0.36 network link should serve as a backup when the OSPF link goes down. The floating static route command ip route 0.0.0.0 0.0.0.0 S0/0/1 100 was issued on R1 and now traffic is using the backup link even when the OSPF link is up and functioning. Which change should be made to the static route command so that traffic will only use the OSPF link when it is up?",
     "options": [
-      "GigabitEthernet0/0",
-      "GigabitEthernet0/1",
-      "Change the administrative distance to 120.",
-      "::/0"
+      "The route was manually entered by an administrator.",
+      "the virtual IP address and the virtual MAC address for the HSRP group 1",
+      "Remove the route using the no ip route command.",
+      "Change the administrative distance to 120."
     ],
     "correct_answers": [
       "Change the administrative distance to 120."
@@ -10200,10 +10200,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A junior technician was adding a route to a LAN router. A traceroute to a device on the new network revealed a wrong path and unreachable status. What should be done or checked?",
     "options": [
-      "::/0",
-      "exit interface",
-      "GigabitEthernet0/0",
-      "Check the configuration of the exit interface on the new static route."
+      "Check the configuration of the exit interface on the new static route.",
+      "The IP address of the default gateway router is not contained in the excluded address list.",
+      "send the packet out interface Serial0/0/1",
+      "The route was manually entered by an administrator."
     ],
     "correct_answers": [
       "Check the configuration of the exit interface on the new static route."
@@ -10216,10 +10216,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. When a packet arrives on interface Serial0/0/0 on R1, with a destination IP address of PC1, which two events occur? (Choose two)",
     "options": [
-      "next-hop IP address",
       "Router R1 will forward the packet out Gig0/1.\nRouter R1 will de-encapsulate the packet and encapsulate it in an Ethernet frame.",
-      "Serial0/0/1",
-      "administrative distance"
+      "rogue access point",
+      "HSRP",
+      "2682112"
     ],
     "correct_answers": [
       "Router R1 will forward the packet out Gig0/1.\nRouter R1 will de-encapsulate the packet and encapsulate it in an Ethernet frame."
@@ -10233,9 +10233,9 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. How was the host route 2001:DB8:CAFE:4::1/128 installed in the routing table?",
     "options": [
-      "floating static route",
-      "administrative distance",
-      "GigabitEthernet0/1",
+      "The IP address of the default gateway router is not contained in the excluded address list.",
+      "Check the routing table for a missing static route.",
+      "Check the configuration of the exit interface on the new static route.",
       "The route was manually entered by an administrator."
     ],
     "correct_answers": [
@@ -10262,10 +10262,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. Based on the command output shown, what is the status of the EtherChannel?",
     "options": [
-      "The EtherChannel is in use and functional as indicated by the SU and P flags in the command output.",
-      "VTP",
-      "SNMP",
-      "PVST+"
+      "Configure the port as an 802.1q trunk port.",
+      "The allowed VLANs on the backup link were not configured correctly.",
+      "introducing a rogue switch and enabling trunking",
+      "The EtherChannel is in use and functional as indicated by the SU and P flags in the command output."
     ],
     "correct_answers": [
       "The EtherChannel is in use and functional as indicated by the SU and P flags in the command output."
@@ -10292,10 +10292,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which type of traffic is designed for a native VLAN?",
     "options": [
-      "voice VLAN",
-      "access mode instead of trunk mode",
+      "wireless router",
+      "floating static route",
       "untagged",
-      "allowed VLAN list"
+      "traps"
     ],
     "correct_answers": [
       "untagged"
@@ -10308,10 +10308,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. PC-A and PC-B are both in VLAN 60. PC-A is unable to communicate with PC-B. What is the problem?",
     "options": [
-      "The VLAN that is used by PC-A is not in the list of allowed VLANs on the trunk.",
-      "allowed VLAN list",
-      "default VLAN",
-      "management VLAN"
+      "The encapsulation is misconfigured on a subinterface.",
+      "The allowed VLANs on the backup link were not configured correctly.",
+      "It enables DAI on specific switch interfaces previously configured with DHCP snooping.",
+      "The VLAN that is used by PC-A is not in the list of allowed VLANs on the trunk."
     ],
     "correct_answers": [
       "The VLAN that is used by PC-A is not in the list of allowed VLANs on the trunk."
@@ -10325,10 +10325,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Match the DTP mode with its function.",
     "options": [
-      "trunk encapsulation mismatch",
-      "voice VLAN",
-      "native VLAN mismatch",
-      "Dynamic auto: passive trunk negotiation; trunks with trunk or desirable neighbors. Dynamic desirable: actively\nnegotiates a trunk. Trunk: permanent trunk mode. Nonegotiate: disables DTP negotiation; configure the link\nmode manually."
+      "authenticator",
+      "WPA2 Enterprise",
+      "Dynamic auto: passive trunk negotiation; trunks with trunk or desirable neighbors. Dynamic desirable: actively\nnegotiates a trunk. Trunk: permanent trunk mode. Nonegotiate: disables DTP negotiation; configure the link\nmode manually.",
+      "wireless router"
     ],
     "correct_answers": [
       "Dynamic auto: passive trunk negotiation; trunks with trunk or desirable neighbors. Dynamic desirable: actively\nnegotiates a trunk. Trunk: permanent trunk mode. Nonegotiate: disables DTP negotiation; configure the link\nmode manually."
@@ -10341,10 +10341,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What type of VLAN is configured specifically for network traffic such as SSH, Telnet, HTTPS, HTTP, and SNMP?",
     "options": [
-      "allowed VLAN list",
-      "trunk encapsulation mismatch",
       "management VLAN",
-      "vlan.dat in flash memory"
+      "VTP",
+      "Dynamic ARP Inspection",
+      "WPA2 Enterprise"
     ],
     "correct_answers": [
       "management VLAN"
@@ -10357,10 +10357,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. The users on the LAN network of R1 cannot receive an IPv6 address from the configured stateful DHCPv6 server. What is missing from the stateful DHCPv6 configuration on router R1?",
     "options": [
-      "DHCPDISCOVER",
-      "stateful DHCPv6",
       "The FA0/0 interface is missing the command that informs the clients to use stateful DHCPv6.",
-      "DHCPv6 Guard"
+      "The ip helper-address command is missing.",
+      "to Fa0/1, Fa0/2, and Fa0/3 only",
+      "1. DHCPDISCOVER. 2. DHCPOFFER. 3. DHCPREQUEST. 4. DHCPACK."
     ],
     "correct_answers": [
       "The FA0/0 interface is missing the command that informs the clients to use stateful DHCPv6."
@@ -10399,10 +10399,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. The administrator wants to enable port security on an interface on switch S1, but the command was rejected. Which conclusion can be drawn?",
     "options": [
-      "The interface must be initially configured with the switchport mode access command.",
-      "Dynamic ARP Inspection",
       "MAC address table overflow",
-      "restrict"
+      "all PortFast-enabled ports",
+      "User accounts must be configured locally on each device, which is an unscalable authentication solution.",
+      "The interface must be initially configured with the switchport mode access command."
     ],
     "correct_answers": [
       "The interface must be initially configured with the switchport mode access command."
@@ -10416,10 +10416,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "On which port should Dynamic ARP Inspection (DAI) be configured on a switch?",
     "options": [
-      "MAC address table overflow",
-      "Root guard",
-      "an uplink port to another switch",
-      "BPDU guard"
+      "so that the attacker can see frames that are destined for other hosts",
+      "The VLANs for user access ports should be different VLANs than any native VLANs used on trunk ports.",
+      "It enables port security on an interface.",
+      "an uplink port to another switch"
     ],
     "correct_answers": [
       "an uplink port to another switch"
@@ -10432,10 +10432,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. A network administrator is configuring DAI on switch SW1. What is the result of entering the exhibited commands?",
     "options": [
-      "Dynamic ARP Inspection",
-      "protect",
-      "Root guard",
-      "DAI will validate only the destination MAC addresses."
+      "DAI will validate only the destination MAC addresses.",
+      "sticky secure MAC addresses",
+      "so that the attacker can see frames that are destined for other hosts",
+      "It checks the source L2 address in the Ethernet header against the sender L2 address in the ARP body."
     ],
     "correct_answers": [
       "DAI will validate only the destination MAC addresses."
@@ -10449,10 +10449,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which Cisco solution helps prevent ARP spoofing and ARP poisoning attacks?",
     "options": [
-      "protect",
+      "Enable port security.",
+      "EtherChannel",
       "Dynamic ARP Inspection",
-      "shutdown",
-      "authenticator"
+      "wireless router"
     ],
     "correct_answers": [
       "Dynamic ARP Inspection"
@@ -10465,10 +10465,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is the reason for disabling SSID broadcasting and changing the default SSID on a wireless access point?",
     "options": [
-      "CAPWAP",
-      "5 GHz band",
-      "RADIUS",
-      "Wireless clients must then have the SSID manually configured to connect to the wireless network."
+      "It identifies the VLAN number.",
+      "Users will not be able to use the WLAN.",
+      "Wireless clients must then have the SSID manually configured to connect to the wireless network.",
+      "The switch replaces the old entry and uses the more current port."
     ],
     "correct_answers": [
       "Wireless clients must then have the SSID manually configured to connect to the wireless network."
@@ -10481,10 +10481,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What are two characteristics of Cisco Express Forwarding (CEF)? (Choose two.)",
     "options": [
-      "DTP",
-      "HSRP",
-      "This is the fastest forwarding mechanism on Cisco routers and multilayer switches.\nPackets are forwarded based on information in the FIB and an adjacency table.",
-      "CDP"
+      "CONTROLLER",
+      "Serial0/0/0",
+      "Trunk2",
+      "This is the fastest forwarding mechanism on Cisco routers and multilayer switches.\nPackets are forwarded based on information in the FIB and an adjacency table."
     ],
     "correct_answers": [
       "This is the fastest forwarding mechanism on Cisco routers and multilayer switches.\nPackets are forwarded based on information in the FIB and an adjacency table."
@@ -10497,10 +10497,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network administrator of a college is configuring WLAN security with WPA2 Enterprise authentication. Which server is required when deploying this type of authentication?",
     "options": [
-      "CAPWAP",
+      "LACP",
       "RADIUS",
-      "WPA3",
-      "SSID broadcast"
+      "STP",
+      "TACACS+"
     ],
     "correct_answers": [
       "RADIUS"
@@ -10513,10 +10513,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is a potential issue when using the WLC to upgrade and deploy the latest firmware image to all APs?",
     "options": [
-      "RADIUS",
-      "WPA2 Enterprise",
-      "channels 1, 6, and 11",
-      "Users will not be able to use the WLAN."
+      "Users will not be able to use the WLAN.",
+      "Create static routes to all internal networks and a default route to the internet.",
+      "to facilitate group configuration and management of multiple WLANs through a WLC",
+      "to reduce outsiders intercepting data or accessing the wireless network by using a well-known address range"
     ],
     "correct_answers": [
       "Users will not be able to use the WLAN."
@@ -10529,10 +10529,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network administrator is configuring a WLC to provide WLAN access to users in an office building. When testing the newly created WLAN, the administrator does not see the SSID from a wireless device. What is a possible cause?",
     "options": [
+      "to facilitate group configuration and management of multiple WLANs through a WLC",
       "The new WLAN needs to be enabled.",
-      "evil twin",
-      "WEP",
-      "WPA2 Enterprise"
+      "a key that matches the key on the AP",
+      "to reduce outsiders intercepting data or accessing the wireless network by using a well-known address range"
     ],
     "correct_answers": [
       "The new WLAN needs to be enabled."
@@ -10545,10 +10545,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is the best way to prevent a VLAN hopping attack?",
     "options": [
-      "trunk encapsulation mismatch",
-      "data VLAN",
-      "default VLAN",
-      "Disable trunk negotiation for trunk ports and statically set nontrunk ports as access ports."
+      "Disable trunk negotiation for trunk ports and statically set nontrunk ports as access ports.",
+      "introducing a rogue switch and enabling trunking",
+      "The VLAN that is used by PC-A is not in the list of allowed VLANs on the trunk.",
+      "It enters configuration mode for a switch virtual interface."
     ],
     "correct_answers": [
       "Disable trunk negotiation for trunk ports and statically set nontrunk ports as access ports."
@@ -10561,10 +10561,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "An administrator has configured a DHCPv4 relay router and issued these commands: Router(config)# interface g0/0 Router(config-if)# ip address 10.0.1.1 255.255.255.0 Router(config-if)# no shutdown Router(config-if)# exit Router(config)# ip dhcp pool RELAY Router(dhcp-config)# end The clients are not receiving IP parameters from the DHCPv4 server. What is a possible cause?",
     "options": [
+      "The state is not maintained by the DHCPv6 server under stateless DHCPv6 operation.",
       "The ip helper-address command is missing.",
-      "DHCP snooping",
-      "DHCPDISCOVER",
-      "DHCPNAK"
+      "It enables DHCP snooping globally on a switch.",
+      "The FA0/0 interface is missing the command that informs the clients to use stateful DHCPv6."
     ],
     "correct_answers": [
       "The ip helper-address command is missing."
@@ -10577,10 +10577,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Consider the following command: ip route 192.168.10.0 255.255.255.0 10.10.10.2 5 What does the 5 at the end of the command signify?",
     "options": [
-      "GigabitEthernet0/0",
-      "administrative distance",
+      "STP",
+      "SLAAC",
       "floating static route",
-      "GigabitEthernet0/1"
+      "administrative distance"
     ],
     "correct_answers": [
       "administrative distance"
@@ -10593,10 +10593,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which three components are combined to form a bridge ID? (Choose three.)",
     "options": [
-      "SNMP",
-      "RSTP",
-      "RADIUS",
-      "extended system ID\nbridge priority\nMAC address"
+      "WLANs",
+      "VLAN configuration",
+      "extended system ID\nbridge priority\nMAC address",
+      "PAgP"
     ],
     "correct_answers": [
       "extended system ID\nbridge priority\nMAC address"
@@ -10609,10 +10609,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. What will router R1 do with a packet that has a destination IPv6 address of 2001:db8:cafe:5::1?",
     "options": [
-      "DHCPDISCOVER",
       "forward the packet out Serial0/0/0",
-      "DHCPv6 Guard",
-      "stateless DHCPv6"
+      "It displays the IP-to-MAC address associations for switch interfaces.",
+      "1. DHCPDISCOVER. 2. DHCPOFFER. 3. DHCPREQUEST. 4. DHCPACK.",
+      "The state is not maintained by the DHCPv6 server under stateless DHCPv6 operation."
     ],
     "correct_answers": [
       "forward the packet out Serial0/0/0"
@@ -10639,10 +10639,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. R1 was configured with the static route command ip route 209.165.200.224 255.255.255.224 S0/0/0 and consequently users on network 172.16.0.0/16 are unable to reach resources on the Internet. How should this static route be changed to allow user traffic from the LAN to reach the Internet? CCNA 2 v7 Switching Routing and Wireless Essentials-Version-Final-Answers-3",
     "options": [
-      "WPA2 Enterprise",
-      "channels 1, 5, and 9",
+      "to facilitate group configuration and management of multiple WLANs through a WLC",
+      "Set the WAN connection in the wireless router as a DHCP client.",
       "Change the destination network and mask to 0.0.0.0 0.0.0.0",
-      "WPA2 Personal"
+      "Wireless clients must then have the SSID manually configured to connect to the wireless network."
     ],
     "correct_answers": [
       "Change the destination network and mask to 0.0.0.0 0.0.0.0"
@@ -10681,10 +10681,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is a method to launch a VLAN hopping attack?",
     "options": [
-      "native VLAN mismatch",
       "introducing a rogue switch and enabling trunking",
-      "default VLAN",
-      "trunk encapsulation mismatch"
+      "The encapsulation is misconfigured on a subinterface.",
+      "Disable trunk negotiation for trunk ports and statically set nontrunk ports as access ports.",
+      "RTA is using the same subnet for VLAN 20 and VLAN 30."
     ],
     "correct_answers": [
       "introducing a rogue switch and enabling trunking"
@@ -10697,10 +10697,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A cybersecurity analyst is using the macof tool to evaluate configurations of switches deployed in the backbone network of an organization. Which type of LAN attack is the analyst targeting during this evaluation?",
     "options": [
-      "protect",
-      "MAC address table overflow",
-      "authenticator",
-      "Dynamic ARP Inspection"
+      "all PortFast-enabled ports",
+      "sticky secure MAC addresses",
+      "rogue switches on a network",
+      "MAC address table overflow"
     ],
     "correct_answers": [
       "MAC address table overflow"
@@ -10713,10 +10713,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. A network administrator is configuring a router as a DHCPv6 server. The administrator issues a show ipv6 dhcp pool command to verify the configuration. Which statement explains the reason that the number of active clients is 0?",
     "options": [
-      "DHCPACK",
+      "1. DHCPDISCOVER. 2. DHCPOFFER. 3. DHCPREQUEST. 4. DHCPACK.",
       "The state is not maintained by the DHCPv6 server under stateless DHCPv6 operation.",
-      "stateful DHCPv6",
-      "DHCP starvation"
+      "The interface is incorrect.",
+      "It displays the IP-to-MAC address associations for switch interfaces."
     ],
     "correct_answers": [
       "The state is not maintained by the DHCPv6 server under stateless DHCPv6 operation."
@@ -10730,10 +10730,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. A network administrator configured routers R1 and R2 as part of HSRP group 1. After the routers have been reloaded, a user on Host1 complained of lack of connectivity to the Internet The network administrator issued the show standby brief command on both routers to verify the HSRP operations. In addition, the administrator observed the ARP table on Host1. Which entry should be seen in the ARP table on Host1 in order to gain connectivity to the Internet?",
     "options": [
-      "FE80::/10",
+      "Remove the route using the no ip route command.",
+      "Check the routing table for a missing static route.",
       "the virtual IP address and the virtual MAC address for the HSRP group 1",
-      "::/0",
-      "default static route"
+      "The IP address of the default gateway router is not contained in the excluded address list."
     ],
     "correct_answers": [
       "the virtual IP address and the virtual MAC address for the HSRP group 1"
@@ -10747,10 +10747,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Match the forwarding characteristic to its type.",
     "options": [
-      "STP",
-      "DTP",
-      "RIPv2",
-      "Cut-through: begins forwarding after reading the destination MAC address; low latency; may forward invalid\nframes. Store-and-forward: receives the entire frame and checks for errors; forwards valid frames."
+      "Cut-through: begins forwarding after reading the destination MAC address; low latency; may forward invalid\nframes. Store-and-forward: receives the entire frame and checks for errors; forwards valid frames.",
+      "WPA2 Enterprise",
+      "HSRP",
+      "DTP"
     ],
     "correct_answers": [
       "Cut-through: begins forwarding after reading the destination MAC address; low latency; may forward invalid\nframes. Store-and-forward: receives the entire frame and checks for errors; forwards valid frames."
@@ -10764,10 +10764,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which statement is correct about how a Layer 2 switch determines how to forward frames?",
     "options": [
-      "The switch drops the frame.",
-      "The switch forwards the frame out of the specified port.",
+      "The switch updates the refresh timer for the entry.",
+      "MAC address of the virtual router",
       "Frame forwarding decisions are based on MAC address and port mappings in the CAM table.",
-      "The switch adds the MAC address and incoming port number to the table."
+      "Copy the running configuration to the startup configuration."
     ],
     "correct_answers": [
       "Frame forwarding decisions are based on MAC address and port mappings in the CAM table."
@@ -10780,10 +10780,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which statement describes a result after multiple Cisco LAN switches are interconnected?",
     "options": [
-      "The broadcast domain expands to all switches.",
-      "The switch adds the MAC address and incoming port number to the table.",
-      "The collision domain is expanded.",
-      "The switch forwards the frame out of the specified port."
+      "STP will block one of the redundant links.",
+      "Frame forwarding decisions are based on MAC address and port mappings in the CAM table.",
+      "The size of the broadcast domain is increased.",
+      "The broadcast domain expands to all switches."
     ],
     "correct_answers": [
       "The broadcast domain expands to all switches."
@@ -10796,10 +10796,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Match the link state to the interface and protocol status.",
     "options": [
-      "TACACS+",
+      "The size of the broadcast domain is increased.",
       "Layer 1 problem: down/down. Layer 2 problem: up/down. Disabled: administratively down. Operational: up/up.",
-      "STP",
-      "Telnet"
+      "PortFast is not configured on all access ports.",
+      "rogue switches on a network"
     ],
     "correct_answers": [
       "Layer 1 problem: down/down. Layer 2 problem: up/down. Disabled: administratively down. Operational: up/up."
@@ -10813,10 +10813,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "An administrator is trying to remove configurations from a switch. After using the command erase startup-config and reloading the switch, the administrator finds that VLANs 10 and 100 still exist on the switch. Why were these VLANs not removed?",
     "options": [
-      "access mode instead of trunk mode",
-      "native VLAN mismatch",
-      "allowed VLAN list",
-      "Because these VLANs are stored in a file that is called vlan.dat that is located in flash memory, this file must\nbe manually deleted."
+      "HSRP",
+      "WPA2 and AES",
+      "Because these VLANs are stored in a file that is called vlan.dat that is located in flash memory, this file must\nbe manually deleted.",
+      "STP"
     ],
     "correct_answers": [
       "Because these VLANs are stored in a file that is called vlan.dat that is located in flash memory, this file must\nbe manually deleted."
@@ -10829,10 +10829,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Match the description to the correct VLAN type.",
     "options": [
-      "trunk encapsulation mismatch",
-      "allowed VLAN list",
+      "untagged",
+      "HSRP",
       "Data VLAN: user-generated traffic. Default VLAN: initial port membership. Management VLAN: switch\nmanagement access using an IP address. Native VLAN: untagged traffic across an 802.1Q trunk.",
-      "vlan.dat in flash memory"
+      "CONTROLLER"
     ],
     "correct_answers": [
       "Data VLAN: user-generated traffic. Default VLAN: initial port membership. Management VLAN: switch\nmanagement access using an IP address. Native VLAN: untagged traffic across an 802.1Q trunk."
@@ -10846,10 +10846,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. A network administrator has connected two switches together using EtherChannel technology. If STP is running, what will be the end result?",
     "options": [
-      "The switch updates the refresh timer for the entry.",
-      "The switch drops the frame.",
-      "The switch adds the MAC address and incoming port number to the table.",
-      "STP will block one of the redundant links."
+      "Copy the running configuration to the startup configuration.",
+      "STP will block one of the redundant links.",
+      "alternate, designated, root, root",
+      "the source MAC address and the incoming port"
     ],
     "correct_answers": [
       "STP will block one of the redundant links."
@@ -10863,10 +10863,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is a secure configuration option for remote access to a network device?",
     "options": [
-      "STP",
-      "VRRP",
+      "EtherChannel",
       "Configure SSH.",
-      "RSTP"
+      "enabling DHCPv6 Guard",
+      "channels 1, 6, and 11"
     ],
     "correct_answers": [
       "Configure SSH."
@@ -10879,10 +10879,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which wireless encryption method is the most secure?",
     "options": [
-      "WPA3",
-      "WPA2 with AES",
-      "rogue access point",
-      "channels 1, 6, and 11"
+      "WPA2 and AES",
+      "WPA2 Personal",
+      "WPA and TKIP",
+      "WPA2 with AES"
     ],
     "correct_answers": [
       "WPA2 with AES"
@@ -10895,10 +10895,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "After attaching four PCs to the switch ports, configuring the SSID and setting authentication properties for a small office network, a technician successfully tests the connectivity of all PCs that are connected to the switch and WLAN. A firewall is then configured on the device prior to connecting it to the Internet. What type of network device includes all of the described features?",
     "options": [
-      "rogue access point",
-      "wireless router",
-      "CAPWAP",
-      "WPA2 Enterprise"
+      "management VLAN",
+      "GLBP",
+      "SSH",
+      "wireless router"
     ],
     "correct_answers": [
       "wireless router"
@@ -10911,10 +10911,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. Host A has sent a packet to host B. What will be the source MAC and IP addresses on the packet when it arrives at host B? CCNA 2 v7 Switching Routing and Wireless Essentials-Version-Final-Answers-21",
     "options": [
-      "AES",
       "Source MAC: 00E0.FE91.7799 Source IP: 10.1.1.10",
-      "2.4 GHz band",
-      "RADIUS"
+      "to facilitate group configuration and management of multiple WLANs through a WLC",
+      "to provide privacy and integrity to wireless traffic by using encryption",
+      "Set the WAN connection in the wireless router as a DHCP client."
     ],
     "correct_answers": [
       "Source MAC: 00E0.FE91.7799 Source IP: 10.1.1.10"
@@ -10928,9 +10928,9 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. In addition to static routes directing traffic to networks 10.10.0.0/16 and 10.20.0.0/16, Router HQ is also configured with the following command: ip route 0.0.0.0 0.0.0.0 serial 0/1/1 What is the purpose of this command? CCNA 2 v7 Switching Routing and Wireless Essentials-Version-Final-Answers-23",
     "options": [
-      "TKIP",
-      "AES",
-      "WPA2 Personal",
+      "WPA2 with AES",
+      "::/0",
+      "SLAAC",
       "Packets with a destination network that is not 10.10.0.0/16 or is not 10.20.0.0/16 or is not a directly connected\nnetwork will be forwarded to the Internet."
     ],
     "correct_answers": [
@@ -10945,10 +10945,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What protocol or technology disables redundant paths to eliminate Layer 2 loops?",
     "options": [
-      "VRRP",
-      "STP",
-      "VTP",
-      "OSPF"
+      "OSPF",
+      "LACP",
+      "EIGRP",
+      "STP"
     ],
     "correct_answers": [
       "STP"
@@ -10961,10 +10961,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. Based on the exhibited configuration and output, why is VLAN 99 missing? CCNA 2 v7 Switching Routing and Wireless Essentials-Version-Final-Answers-25",
     "options": [
-      "WEP",
+      "Source MAC: 00E0.FE91.7799 Source IP: 10.1.1.10",
       "because VLAN 99 has not yet been created",
-      "WPA3",
-      "CAPWAP"
+      "The switch replaces the old entry and uses the more current port.",
+      "It identifies the VLAN number."
     ],
     "correct_answers": [
       "because VLAN 99 has not yet been created"
@@ -10978,10 +10978,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which two VTP modes allow for the creation, modification, and deletion of VLANs on the local switch? (Choose two.)",
     "options": [
-      "management VLAN",
+      "VLAN configuration",
+      "authenticator",
       "server\ntransparent",
-      "default VLAN",
-      "access mode instead of trunk mode"
+      "RADIUS"
     ],
     "correct_answers": [
       "server\ntransparent"
@@ -10994,10 +10994,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which three steps should be taken before moving a Cisco switch to a new VTP management domain? (Choose three.)",
     "options": [
-      "native VLAN mismatch",
-      "default VLAN",
+      "wireless router",
+      "Dynamic ARP Inspection",
       "Configure the switch with the name of the new management domain.\nSelect the correct VTP mode and version.\nReboot the switch.",
-      "VLAN configuration"
+      "Enable port security."
     ],
     "correct_answers": [
       "Configure the switch with the name of the new management domain.\nSelect the correct VTP mode and version.\nReboot the switch."
@@ -11010,10 +11010,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network administrator is preparing the implementation of Rapid PVST+ on a production network. How are the Rapid PVST+ link types determined on the switch interfaces?",
     "options": [
-      "RADIUS",
-      "AES",
-      "Link types are determined automatically.",
-      "channels 1, 6, and 11"
+      "to provide privacy and integrity to wireless traffic by using encryption",
+      "Change the destination network and mask to 0.0.0.0 0.0.0.0",
+      "Wireless clients must then have the SSID manually configured to connect to the wireless network.",
+      "Link types are determined automatically."
     ],
     "correct_answers": [
       "Link types are determined automatically."
@@ -11026,10 +11026,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. All the displayed switches are Cisco 2960 switches with the same default priority and operating at the same bandwidth. Which three ports will be STP designated ports? (Choose three.) CCNA 2 v7 Switching Routing and Wireless Essentials-Version-Final-Answers-29",
     "options": [
+      "WPA2 and AES",
       "fa0/13\nfa0/10\nfa0/21",
-      "5 GHz band",
-      "WPA2 Personal",
-      "WEP"
+      "management VLAN",
+      "HSRP"
     ],
     "correct_answers": [
       "fa0/13\nfa0/10\nfa0/21"
@@ -11043,10 +11043,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "How will a router handle static routing differently if Cisco Express Forwarding is disabled?",
     "options": [
+      "Check the routing table for a missing static route.",
       "Ethernet multiaccess interfaces will require fully specified static routes to avoid routing inconsistencies.",
-      "next-hop IP address",
-      "default static route",
-      "host route"
+      "The route was manually entered by an administrator.",
+      "Remove the route using the no ip route command."
     ],
     "correct_answers": [
       "Ethernet multiaccess interfaces will require fully specified static routes to avoid routing inconsistencies."
@@ -11060,9 +11060,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "Compared with dynamic routes, what are two advantages of using static routes on a router? (Choose two.)",
     "options": [
       "They improve network security.\nThey use fewer router resources.",
-      "default static route",
-      "next-hop IP address",
-      "administrative distance"
+      "VLAN configuration",
+      "authenticator",
+      "enabling DHCPv6 Guard"
     ],
     "correct_answers": [
       "They improve network security.\nThey use fewer router resources."
@@ -11075,10 +11075,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. Which route was configured as a static route to a specific network using the next-hop address?",
     "options": [
-      "S 10.17.2.0/24 [1/0] via 10.16.2.2",
-      "next-hop IP address",
-      "administrative distance",
-      "GigabitEthernet0/1"
+      "Ethernet multiaccess interfaces will require fully specified static routes to avoid routing inconsistencies.",
+      "The route was manually entered by an administrator.",
+      "Remove the route using the no ip route command.",
+      "S 10.17.2.0/24 [1/0] via 10.16.2.2"
     ],
     "correct_answers": [
       "S 10.17.2.0/24 [1/0] via 10.16.2.2"
@@ -11092,10 +11092,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is the effect of entering the spanning-tree portfast configuration command on a switch?",
     "options": [
-      "The switch drops the frame.",
-      "The size of the broadcast domain is increased.",
-      "The switch updates the refresh timer for the entry.",
-      "It enables portfast on a specific switch interface."
+      "The switch will forward the frame out all ports except the incoming port.",
+      "The broadcast domain expands to all switches.",
+      "It enables portfast on a specific switch interface.",
+      "SW1 floods the frame on all ports on SW1, excluding the port through which the frame entered the switch."
     ],
     "correct_answers": [
       "It enables portfast on a specific switch interface."
@@ -11108,10 +11108,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is the IPv6 prefix that is used for link-local addresses?",
     "options": [
-      "DHCPNAK",
-      "DHCP snooping",
-      "DHCPDISCOVER",
-      "FE80::/10"
+      "2001:DB8::/32",
+      "FE80::/10",
+      "FC00::/7",
+      "FF02::1"
     ],
     "correct_answers": [
       "FE80::/10"
@@ -11125,9 +11125,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "Which two statements are characteristics of routed ports on a multilayer switch? (Choose two.)",
     "options": [
       "In a switched network, they are mostly configured between switches at the core and distribution layers.\nThey are not associated with a particular VLAN.",
-      "host route",
-      "next-hop IP address",
-      "Serial0/0/0"
+      "stateful",
+      "restrict",
+      "WPA2 and AES"
     ],
     "correct_answers": [
       "In a switched network, they are mostly configured between switches at the core and distribution layers.\nThey are not associated with a particular VLAN."
@@ -11140,10 +11140,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Successful inter-VLAN routing has been operating on a network with multiple VLANs across multiple switches for some time. When an inter- switch trunk link fails and Spanning Tree Protocol brings up a backup trunk link, it is reported that hosts on two VLANs can access some, but not all the network resources that could be accessed previously. Hosts on all other VLANS do not have this problem. What is the most likely cause of this problem?",
     "options": [
+      "It enables DAI on specific switch interfaces previously configured with DHCP snooping.",
+      "It enters configuration mode for a switch virtual interface.",
       "The allowed VLANs on the backup link were not configured correctly.",
-      "allowed VLAN list",
-      "native VLAN mismatch",
-      "voice VLAN"
+      "dynamic desirable - trunk dynamic desirable - dynamic desirable dynamic desirable - dynamic auto"
     ],
     "correct_answers": [
       "The allowed VLANs on the backup link were not configured correctly."
@@ -11156,10 +11156,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What action takes place when a frame entering a switch has a multicast destination MAC address?",
     "options": [
-      "The switch adds the MAC address and incoming port number to the table.",
-      "The switch drops the frame.",
-      "The switch will forward the frame out all ports except the incoming port.",
-      "The size of the broadcast domain is increased."
+      "when the Layer 2 switch needs to be remotely managed",
+      "alternate, designated, root, root",
+      "Ensure that the old default route has been removed from the company edge routers.",
+      "The switch will forward the frame out all ports except the incoming port."
     ],
     "correct_answers": [
       "The switch will forward the frame out all ports except the incoming port."
@@ -11172,10 +11172,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Select the three PAgP channel establishment modes. (Choose three.)",
     "options": [
-      "OSPF",
-      "auto\ndesirable\non",
-      "PAgP",
-      "GLBP"
+      "turning on DHCP snooping",
+      "fe80::/10",
+      "enabling DHCPv6 Guard",
+      "auto\ndesirable\non"
     ],
     "correct_answers": [
       "auto\ndesirable\non"
@@ -11188,10 +11188,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A static route has been configured on a router. However, the destination network no longer exists. What should an administrator do to remove the static route from the routing table?",
     "options": [
+      "S 10.17.2.0/24 [1/0] via 10.16.2.2",
       "Remove the route using the no ip route command.",
-      "default static route",
-      "FE80::/10",
-      "floating static route"
+      "Ethernet multiaccess interfaces will require fully specified static routes to avoid routing inconsistencies.",
+      "The IP address of the default gateway router is not contained in the excluded address list."
     ],
     "correct_answers": [
       "Remove the route using the no ip route command."
@@ -11204,10 +11204,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. What can be concluded about the configuration shown on R1?",
     "options": [
-      "R1 is configured as a DHCPv4 relay agent.",
-      "RADIUS",
-      "TACACS+",
-      "RIPv2"
+      "The ip helper-address command was applied on the wrong interface.",
+      "the virtual IP address and the virtual MAC address for the HSRP group 1",
+      "SW1 floods the frame on all ports on SW1, excluding the port through which the frame entered the switch.",
+      "R1 is configured as a DHCPv4 relay agent."
     ],
     "correct_answers": [
       "R1 is configured as a DHCPv4 relay agent."
@@ -11221,10 +11221,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Match the step to each switch boot sequence description.",
     "options": [
-      "1. Execute POST. 2. Load the boot loader. 3. Initialize the CPU. 4. Initialize flash. 5. Locate and load Cisco\nIOS.",
-      "FE80::/10",
-      "next-hop IP address",
-      "exit interface"
+      "Configure SSH.",
+      "Trunk2",
+      "administrative distance",
+      "1. Execute POST. 2. Load the boot loader. 3. Initialize the CPU. 4. Initialize flash. 5. Locate and load Cisco\nIOS."
     ],
     "correct_answers": [
       "1. Execute POST. 2. Load the boot loader. 3. Initialize the CPU. 4. Initialize flash. 5. Locate and load Cisco\nIOS."
@@ -11238,10 +11238,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. R1 has been configured as shown. However, PC1 is not able to receive an IPv4 address. What is the problem?",
     "options": [
-      "GLBP",
-      "HSRP",
+      "A cable has not been attached to the port.",
+      "Frame forwarding decisions are based on MAC address and port mappings in the CAM table.",
       "The ip helper-address command was applied on the wrong interface.",
-      "PVST+"
+      "The route was manually entered by an administrator."
     ],
     "correct_answers": [
       "The ip helper-address command was applied on the wrong interface."
@@ -11255,10 +11255,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What two default wireless router settings can affect network security? (Choose two.)",
     "options": [
-      "WPA2 Personal",
+      "management VLAN",
+      "Trunk2",
       "The SSID is broadcast.\nA well-known administrator password is set.",
-      "CAPWAP",
-      "WEP"
+      "FE80::/10"
     ],
     "correct_answers": [
       "The SSID is broadcast.\nA well-known administrator password is set."
@@ -11271,10 +11271,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is the common term given to SNMP log messages that are generated by network devices and sent to the SNMP server?",
     "options": [
-      "traps",
-      "EIGRP",
-      "RIPv2",
-      "LACP"
+      "untagged",
+      "WPA2 Enterprise",
+      "DTP",
+      "traps"
     ],
     "correct_answers": [
       "traps"
@@ -11287,10 +11287,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network administrator is adding a new WLAN on a Cisco 3500 series WLC. Which tab should the administrator use to create a new VLAN interface to be used for the new WLAN?",
     "options": [
-      "WPA3",
-      "WEP",
-      "5 GHz band",
-      "CONTROLLER"
+      "DTP",
+      "enabling DHCPv6 Guard",
+      "CONTROLLER",
+      "PAgP"
     ],
     "correct_answers": [
       "CONTROLLER"
@@ -11303,10 +11303,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network administrator is configuring a WLAN. Why would the administrator change the default DHCP IPv4 addresses on an AP?",
     "options": [
-      "WEP",
-      "WPA3",
       "to reduce outsiders intercepting data or accessing the wireless network by using a well-known address range",
-      "evil twin"
+      "The new WLAN needs to be enabled.",
+      "Users will not be able to use the WLAN.",
+      "to restrict access to the WLAN by authorized, authenticated users only"
     ],
     "correct_answers": [
       "to reduce outsiders intercepting data or accessing the wireless network by using a well-known address range"
@@ -11319,10 +11319,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which two functions are performed by a WLC when using split media access control (MAC)? (Choose two.)",
     "options": [
-      "RADIUS",
-      "CAPWAP",
+      "administrative distance",
+      "enabling DHCPv6 Guard",
       "frame translation to other protocols\nassociation and re-association of roaming clients",
-      "WPA2 Enterprise"
+      "management VLAN"
     ],
     "correct_answers": [
       "frame translation to other protocols\nassociation and re-association of roaming clients"
@@ -11335,10 +11335,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "On what switch ports should BPDU guard be enabled to enhance STP stability?",
     "options": [
+      "MAC address table overflow",
+      "It checks the source L2 address in the Ethernet header against the sender L2 address in the ARP body.",
       "all PortFast-enabled ports",
-      "supplicant",
-      "authenticator",
-      "MAC address table overflow"
+      "The interface must be initially configured with the switchport mode access command."
     ],
     "correct_answers": [
       "all PortFast-enabled ports"
@@ -11351,10 +11351,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which network attack is mitigated by enabling BPDU guard?",
     "options": [
+      "User accounts must be configured locally on each device, which is an unscalable authentication solution.",
+      "DAI will validate only the destination MAC addresses.",
       "rogue switches on a network",
-      "shutdown",
-      "MAC address table overflow",
-      "BPDU guard"
+      "all PortFast-enabled ports"
     ],
     "correct_answers": [
       "rogue switches on a network"
@@ -11367,10 +11367,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Why is DHCP snooping required when using the Dynamic ARP Inspection feature?",
     "options": [
-      "DHCPACK",
-      "It uses the MAC-address-to-IP-address binding database to validate an ARP packet.",
-      "stateful DHCPv6",
-      "DHCPNAK"
+      "The FA0/0 interface is missing the command that informs the clients to use stateful DHCPv6.",
+      "1. DHCPDISCOVER. 2. DHCPOFFER. 3. DHCPREQUEST. 4. DHCPACK.",
+      "The ip helper-address command is missing.",
+      "It uses the MAC-address-to-IP-address binding database to validate an ARP packet."
     ],
     "correct_answers": [
       "It uses the MAC-address-to-IP-address binding database to validate an ARP packet."
@@ -11383,10 +11383,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. What is the metric to forward a data packet with the IPv6 destination address 2001:DB8:ACAD:E:240:BFF:FED4:9DD2?",
     "options": [
-      "DHCPOFFER",
-      "DHCPNAK",
       "2682112",
-      "ip helper-address"
+      "WLANs",
+      "::/0",
+      "traps"
     ],
     "correct_answers": [
       "2682112"
@@ -11400,10 +11400,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network administrator is configuring a new Cisco switch for remote management access. Which three items must be configured on the switch for the task? (Choose three.)",
     "options": [
-      "The switch adds the MAC address and incoming port number to the table.",
-      "The collision domain is expanded.",
-      "The switch drops the frame.",
-      "IP address\nvty lines\ndefault gateway"
+      "stateful",
+      "HSRP",
+      "IP address\nvty lines\ndefault gateway",
+      "VTP"
     ],
     "correct_answers": [
       "IP address\nvty lines\ndefault gateway"
@@ -11442,10 +11442,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A technician is troubleshooting a slow WLAN and decides to use the split-the-traffic approach. Which two parameters would have to be configured to do this? (Choose two.)",
     "options": [
-      "rogue access point",
+      "CONTROLLER",
+      "2682112",
       "Configure the 5 GHz band for streaming multimedia and time sensitive traffic.\nConfigure the 2.4 GHz band for basic internet traffic that is not time sensitive.",
-      "SSID broadcast",
-      "WEP"
+      "Configure SSH."
     ],
     "correct_answers": [
       "Configure the 5 GHz band for streaming multimedia and time sensitive traffic.\nConfigure the 2.4 GHz band for basic internet traffic that is not time sensitive."
@@ -11458,10 +11458,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A company has just switched to a new ISP. The ISP has completed and checked the connection from its site to the company. However, employees at the company are not able to access the internet. What should be done or checked?",
     "options": [
+      "Segment the LAN into smaller LANs and route between them.",
+      "It disables an unused port.",
       "Ensure that the old default route has been removed from the company edge routers.",
-      "The switch forwards the frame out all ports except the incoming port.",
-      "The size of the broadcast domain is increased.",
-      "The switch updates the refresh timer for the entry."
+      "The size of the broadcast domain is increased."
     ],
     "correct_answers": [
       "Ensure that the old default route has been removed from the company edge routers."
@@ -11474,10 +11474,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which information does a switch use to populate the MAC address table?",
     "options": [
-      "The switch forwards the frame out all ports except the incoming port.",
+      "It disables DTP on a non-trunking interface.",
       "the source MAC address and the incoming port",
-      "The switch updates the refresh timer for the entry.",
-      "The switch forwards the frame out of the specified port."
+      "The broadcast domain expands to all switches.",
+      "Segment the LAN into smaller LANs and route between them."
     ],
     "correct_answers": [
       "the source MAC address and the incoming port"
@@ -11490,10 +11490,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. A network administrator is reviewing the configuration of switch S1. Which protocol has been implemented to group multiple physical ports into one logical link?",
     "options": [
-      "The switch drops the frame.",
-      "The collision domain is expanded.",
       "PAgP",
-      "The switch updates the refresh timer for the entry."
+      "HSRP",
+      "OSPF",
+      "SSH"
     ],
     "correct_answers": [
       "PAgP"
@@ -11507,10 +11507,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which type of static route is configured with a greater administrative distance to provide a backup route to a route learned from a dynamic routing protocol?",
     "options": [
-      "Serial0/0/1",
+      "WPA2 with AES",
+      "Serial0/0/0",
       "floating static route",
-      "::/0",
-      "host route"
+      "authenticator"
     ],
     "correct_answers": [
       "floating static route"
@@ -11523,10 +11523,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What action takes place when a frame entering a switch has a unicast destination MAC address appearing in the MAC address table?",
     "options": [
-      "channels 1, 6, and 11",
-      "SSID broadcast",
-      "TKIP",
-      "The switch forwards the frame out of the specified port."
+      "Wireless clients must then have the SSID manually configured to connect to the wireless network.",
+      "The switch forwards the frame out of the specified port.",
+      "because VLAN 99 has not yet been created",
+      "Set the WAN connection in the wireless router as a DHCP client."
     ],
     "correct_answers": [
       "The switch forwards the frame out of the specified port."
@@ -11552,10 +11552,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What protocol or technology allows data to transmit over redundant switch links?",
     "options": [
-      "The collision domain is expanded.",
+      "HSRP",
       "EtherChannel",
-      "The switch updates the refresh timer for the entry.",
-      "The size of the broadcast domain is increased."
+      "::/0",
+      "SSH"
     ],
     "correct_answers": [
       "EtherChannel"
@@ -11568,10 +11568,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. Which three hosts will receive ARP requests from host A, assuming that port Fa0/4 on both switches is configured to carry traffic for multiple VLANs? (Choose three.)",
     "options": [
-      "vlan.dat in flash memory",
+      "DTP",
       "host C\nhost D\nhost F",
-      "voice VLAN",
-      "VLAN configuration"
+      "HSRP",
+      "turning on DHCP snooping"
     ],
     "correct_answers": [
       "host C\nhost D\nhost F"
@@ -11585,10 +11585,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. The network administrator configures both switches as displayed. However, host C is unable to ping host D and host E is unable to ping host F. What action should the administrator take to enable this communication?",
     "options": [
-      "The size of the broadcast domain is increased.",
+      "Frame forwarding decisions are based on MAC address and port mappings in the CAM table.",
       "Configure either trunk port in the dynamic desirable mode.",
-      "The switch updates the refresh timer for the entry.",
-      "The switch forwards the frame out all ports except the incoming port."
+      "The size of the broadcast domain is increased.",
+      "Segment the LAN into smaller LANs and route between them."
     ],
     "correct_answers": [
       "Configure either trunk port in the dynamic desirable mode."
@@ -11602,10 +11602,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is the effect of entering the shutdown configuration command on a switch?",
     "options": [
-      "The switch updates the refresh timer for the entry.",
-      "The switch forwards the frame out all ports except the incoming port.",
       "It disables an unused port.",
-      "The switch adds the MAC address and incoming port number to the table."
+      "The switch will forward the frame out all ports except the incoming port.",
+      "It enables portfast on a specific switch interface.",
+      "Ensure that the old default route has been removed from the company edge routers."
     ],
     "correct_answers": [
       "It disables an unused port."
@@ -11618,10 +11618,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What would be the primary reason an attacker would launch a MAC address overflow attack?",
     "options": [
-      "so that the attacker can see frames that are destined for other hosts",
-      "protect",
-      "restrict",
-      "supplicant"
+      "all PortFast-enabled ports",
+      "Immediately after successful authentication against an AAA data source",
+      "DAI will validate only the destination MAC addresses.",
+      "so that the attacker can see frames that are destined for other hosts"
     ],
     "correct_answers": [
       "so that the attacker can see frames that are destined for other hosts"
@@ -11634,9 +11634,9 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "During the AAA process, when will authorization be implemented?",
     "options": [
-      "shutdown",
-      "port security",
-      "Dynamic ARP Inspection",
+      "The VLANs for user access ports should be different VLANs than any native VLANs used on trunk ports.",
+      "PortFast is not configured on all access ports.",
+      "User accounts must be configured locally on each device, which is an unscalable authentication solution.",
       "Immediately after successful authentication against an AAA data source"
     ],
     "correct_answers": [
@@ -11650,9 +11650,9 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A company security policy requires that all MAC addressing be dynamically learned and added to both the MAC address table and the running configuration on each switch. Which port security configuration will accomplish this?",
     "options": [
-      "supplicant",
-      "Dynamic ARP Inspection",
-      "port security",
+      "Immediately after successful authentication against an AAA data source",
+      "User accounts must be configured locally on each device, which is an unscalable authentication solution.",
+      "PortFast is not configured on all access ports.",
       "sticky secure MAC addresses"
     ],
     "correct_answers": [
@@ -11666,10 +11666,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which three Wi-Fi standards operate in the 2.4GHz range of frequencies? (Choose three.)",
     "options": [
-      "2.4 GHz band",
-      "WPA2 Personal",
       "802.11b\n802.11g\n802.11n",
-      "RADIUS"
+      "Enable port security.",
+      "DTP",
+      "Trunk2"
     ],
     "correct_answers": [
       "802.11b\n802.11g\n802.11n"
@@ -11682,10 +11682,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "To obtain an overview of the spanning tree status of a switched network, a network engineer issues the show spanning-tree command on a switch. Which two items of information will this command display? (Choose two.)",
     "options": [
+      "Configure SSH.",
+      "WPA2 and AES",
       "The root bridge BID.\nThe role of the ports in all VLANs.",
-      "The size of the broadcast domain is increased.",
-      "The switch forwards the frame out all ports except the incoming port.",
-      "The switch updates the refresh timer for the entry."
+      "RADIUS"
     ],
     "correct_answers": [
       "The root bridge BID.\nThe role of the ports in all VLANs."
@@ -11698,10 +11698,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. Which trunk link will not forward any traffic after the root bridge election process is complete?",
     "options": [
-      "access mode instead of trunk mode",
+      "HSRP",
+      "SLAAC",
       "Trunk2",
-      "native VLAN mismatch",
-      "management VLAN"
+      "DHCP starvation"
     ],
     "correct_answers": [
       "Trunk2"
@@ -11715,10 +11715,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which method of IPv6 prefix assignment relies on the prefix contained in RA messages?",
     "options": [
-      "DHCPDISCOVER",
+      "turning on DHCP snooping",
       "SLAAC",
-      "stateful DHCPv6",
-      "DHCPNAK"
+      "WLANs",
+      "wireless router"
     ],
     "correct_answers": [
       "SLAAC"
@@ -11731,10 +11731,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which two protocols are used to provide server-based AAA authentication? (Choose two.)",
     "options": [
-      "Root guard",
-      "Dynamic ARP Inspection",
-      "VLAN hopping",
-      "TACACS+\nRADIUS"
+      "TACACS+\nRADIUS",
+      "EtherChannel",
+      "SSH",
+      "wireless router"
     ],
     "correct_answers": [
       "TACACS+\nRADIUS"
@@ -11747,10 +11747,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network administrator is configuring a WLAN. Why would the administrator disable the broadcast feature for the SSID?",
     "options": [
-      "RADIUS",
-      "2.4 GHz band",
-      "5 GHz band",
-      "to eliminate outsiders scanning for available SSIDs in the area"
+      "The switch replaces the old entry and uses the more current port.",
+      "to reduce outsiders intercepting data or accessing the wireless network by using a well-known address range",
+      "to eliminate outsiders scanning for available SSIDs in the area",
+      "Create static routes to all internal networks and a default route to the internet."
     ],
     "correct_answers": [
       "to eliminate outsiders scanning for available SSIDs in the area"
@@ -11763,10 +11763,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which mitigation technique would prevent rogue servers from providing false IP configuration parameters to clients?",
     "options": [
-      "EIGRP",
-      "LLDP",
+      "::/0",
       "turning on DHCP snooping",
-      "SNMP"
+      "DTP",
+      "GLBP"
     ],
     "correct_answers": [
       "turning on DHCP snooping"
@@ -11779,10 +11779,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network administrator configures the port security feature on a switch. The security policy specifies that each access port should allow up to two MAC addresses. When the maximum number of MAC addresses is reached, a frame with the unknown source MAC address is dropped and a notification is sent to the syslog server. Which security violation mode should be configured for each access port?",
     "options": [
-      "MAC address table overflow",
-      "shutdown",
-      "port security",
-      "restrict"
+      "protect",
+      "restrict",
+      "disable",
+      "shutdown"
     ],
     "correct_answers": [
       "restrict"
@@ -11795,10 +11795,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What protocol or technology defines a group of routers, one of them defined as active and another one as standby?",
     "options": [
-      "Serial0/0/1",
-      "::/0",
+      "GLBP",
       "HSRP",
-      "exit interface"
+      "DTP",
+      "RADIUS"
     ],
     "correct_answers": [
       "HSRP"
@@ -11812,9 +11812,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "Refer to the exhibit. After attempting to enter the configuration that is shown in router RTA, an administrator receives an error and users on VLAN 20 report that they are unable to reach users on VLAN 30. What is causing the problem?",
     "options": [
       "RTA is using the same subnet for VLAN 20 and VLAN 30.",
-      "voice VLAN",
-      "vlan.dat in flash memory",
-      "data VLAN"
+      "Configure the port as an 802.1q trunk port.",
+      "The allowed VLANs on the backup link were not configured correctly.",
+      "Disable trunk negotiation for trunk ports and statically set nontrunk ports as access ports."
     ],
     "correct_answers": [
       "RTA is using the same subnet for VLAN 20 and VLAN 30."
@@ -11828,10 +11828,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which three pairs of trunking modes will establish a functional trunk link between two Cisco switches? (Choose three.)",
     "options": [
-      "native VLAN mismatch",
       "dynamic desirable - trunk dynamic desirable - dynamic desirable dynamic desirable - dynamic auto",
-      "management VLAN",
-      "trunk encapsulation mismatch"
+      "The VLAN that is used by PC-A is not in the list of allowed VLANs on the trunk.",
+      "introducing a rogue switch and enabling trunking",
+      "The encapsulation dot1Q 5 command contains the wrong VLAN."
     ],
     "correct_answers": [
       "dynamic desirable - trunk dynamic desirable - dynamic desirable dynamic desirable - dynamic auto"
@@ -11844,10 +11844,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A technician is configuring a router for a small company with multiple WLANs and doesn’t need the complexity of a dynamic routing protocol. What should be done or checked?",
     "options": [
-      "channels 1, 6, and 11",
-      "Create static routes to all internal networks and a default route to the internet.",
-      "evil twin",
-      "2.4 GHz band"
+      "to restrict access to the WLAN by authorized, authenticated users only",
+      "The switch replaces the old entry and uses the more current port.",
+      "Wireless clients must then have the SSID manually configured to connect to the wireless network.",
+      "Create static routes to all internal networks and a default route to the internet."
     ],
     "correct_answers": [
       "Create static routes to all internal networks and a default route to the internet."
@@ -11860,10 +11860,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A company is deploying a wireless network in the distribution facility in a Boston suburb. The warehouse is quite large and it requires multiple access points to be used. Because some of the company devices still operate at 2.4GHz, the network administrator decides to deploy the 802.11g standard. Which channel assignments on the multiple access points will make sure that the wireless channels are not overlapping?",
     "options": [
-      "AES",
-      "channels 1, 5, and 9",
-      "channels 1, 6, and 11",
-      "WPA3"
+      "untagged",
+      "broadcast DHCPREQUEST",
+      "VLAN configuration",
+      "channels 1, 6, and 11"
     ],
     "correct_answers": [
       "channels 1, 6, and 11"
@@ -11877,9 +11877,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "A network administrator of a small advertising company is configuring WLAN security by using the WPA2 PSK method. Which credential do office users need in order to connect their laptops to the WLAN?",
     "options": [
       "a key that matches the key on the AP",
-      "evil twin",
-      "AES",
-      "TKIP"
+      "Create static routes to all internal networks and a default route to the internet.",
+      "to eliminate outsiders scanning for available SSIDs in the area",
+      "Link types are determined automatically."
     ],
     "correct_answers": [
       "a key that matches the key on the AP"
@@ -11892,10 +11892,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. What are the possible port roles for ports A, B, C, and D in this RSTP-enabled network?",
     "options": [
-      "The collision domain is expanded.",
-      "The switch forwards the frame out all ports except the incoming port.",
       "alternate, designated, root, root",
-      "The switch drops the frame."
+      "when the Layer 2 switch needs to be remotely managed",
+      "The size of the broadcast domain is increased.",
+      "The broadcast domain expands to all switches."
     ],
     "correct_answers": [
       "alternate, designated, root, root"
@@ -11938,10 +11938,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network engineer is troubleshooting a newly deployed wireless network that is using the latest 802.11 standards. When users access high bandwidth services such as streaming video, the wireless network performance is poor. To improve performance the network engineer decides to configure a 5 Ghz frequency band SSID and train users to use that SSID for streaming media services. Why might this solution improve the wireless network performance for that type of service?",
     "options": [
+      "Configure SSH.",
       "The 5 GHz band has more channels and is less crowded than the 2.4 GHz band, which makes it more suited\nto streaming multimedia.",
-      "channels 1, 6, and 11",
-      "SSID broadcast",
-      "rogue access point"
+      "enabling DHCPv6 Guard",
+      "broadcast DHCPREQUEST"
     ],
     "correct_answers": [
       "The 5 GHz band has more channels and is less crowded than the 2.4 GHz band, which makes it more suited\nto streaming multimedia."
@@ -11970,10 +11970,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. Which destination MAC address is used when frames are sent from the workstation to the default gateway?",
     "options": [
-      "The size of the broadcast domain is increased.",
-      "The collision domain is expanded.",
       "MAC address of the virtual router",
-      "The switch updates the refresh timer for the entry."
+      "Ensure that the old default route has been removed from the company edge routers.",
+      "STP will block one of the redundant links.",
+      "Copy the running configuration to the startup configuration."
     ],
     "correct_answers": [
       "MAC address of the virtual router"
@@ -11987,10 +11987,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "After a host has generated an IPv6 address by using the DHCPv6 or SLAAC process, how does the host verify that the address is unique and therefore usable?",
     "options": [
+      "EtherChannel",
+      "Serial0/0/0",
       "The host sends an ICMPv6 neighbor solicitation message to the DHCP or SLAAC-learned address and if no\nneighbor advertisement is returned, the address is considered unique.",
-      "DHCPACK",
-      "DHCP snooping",
-      "DHCPNAK"
+      "enabling DHCPv6 Guard"
     ],
     "correct_answers": [
       "The host sends an ICMPv6 neighbor solicitation message to the DHCP or SLAAC-learned address and if no\nneighbor advertisement is returned, the address is considered unique."
@@ -12020,9 +12020,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "Refer to the exhibit. A network administrator is verifying the configuration of inter-VLAN routing. Users complain that PC2 cannot communicate with PC1. Based on the output, what is the possible cause of the problem?",
     "options": [
       "The encapsulation dot1Q 5 command contains the wrong VLAN.",
-      "data VLAN",
-      "voice VLAN",
-      "management VLAN"
+      "The encapsulation is misconfigured on a subinterface.",
+      "Disable trunk negotiation for trunk ports and statically set nontrunk ports as access ports.",
+      "It enters configuration mode for a switch virtual interface."
     ],
     "correct_answers": [
       "The encapsulation dot1Q 5 command contains the wrong VLAN."
@@ -12036,10 +12036,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. A network administrator is configuring inter-VLAN routing on a network. For now, only one VLAN is being used, but more will be added soon. What is the missing parameter that is shown as the highlighted question mark in the graphic?",
     "options": [
+      "to facilitate group configuration and management of multiple WLANs through a WLC",
+      "Users will not be able to use the WLAN.",
       "It identifies the VLAN number.",
-      "channels 1, 6, and 11",
-      "AES",
-      "rogue access point"
+      "a key that matches the key on the AP"
     ],
     "correct_answers": [
       "It identifies the VLAN number."
@@ -12053,10 +12053,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Match each DHCP message type with its description.",
     "options": [
-      "DHCPACK",
-      "DHCPv6 Guard",
       "DHCPDISCOVER: client searches for servers. DHCPOFFER: server offers a lease. DHCPREQUEST: client\nrequests the selected lease. DHCPACK: server confirms the lease. DHCPNAK: server rejects a request.",
-      "DHCPOFFER"
+      "wireless router",
+      "floating static route",
+      "active"
     ],
     "correct_answers": [
       "DHCPDISCOVER: client searches for servers. DHCPOFFER: server offers a lease. DHCPREQUEST: client\nrequests the selected lease. DHCPACK: server confirms the lease. DHCPNAK: server rejects a request."
@@ -12071,9 +12071,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "What network attack seeks to create a DoS for clients by preventing them from being able to obtain a DHCP lease?",
     "options": [
       "DHCP starvation",
-      "DHCPACK",
-      "SLAAC",
-      "DHCPv6 Guard"
+      "untagged",
+      "Serial0/0/0",
+      "turning on DHCP snooping"
     ],
     "correct_answers": [
       "DHCP starvation"
@@ -12086,10 +12086,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. If the IP addresses of the default gateway router and the DNS server are correct, what is the configuration problem?",
     "options": [
-      "floating static route",
-      "The IP address of the default gateway router is not contained in the excluded address list.",
-      "default static route",
-      "next-hop IP address"
+      "Change the administrative distance to 120.",
+      "Check the configuration of the exit interface on the new static route.",
+      "The route was manually entered by an administrator.",
+      "The IP address of the default gateway router is not contained in the excluded address list."
     ],
     "correct_answers": [
       "The IP address of the default gateway router is not contained in the excluded address list."
@@ -12116,10 +12116,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What protocol or technology uses source IP to destination IP as a load-balancing mechanism?",
     "options": [
-      "STP",
-      "EtherChannel",
-      "SNMP",
-      "GLBP"
+      "administrative distance",
+      "SLAAC",
+      "Configure SSH.",
+      "EtherChannel"
     ],
     "correct_answers": [
       "EtherChannel"
@@ -12133,9 +12133,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "What protocol should be disabled to help mitigate VLAN attacks?",
     "options": [
       "DTP",
-      "allowed VLAN list",
-      "voice VLAN",
-      "VLAN configuration"
+      "TACACS+",
+      "EIGRP",
+      "RADIUS"
     ],
     "correct_answers": [
       "DTP"
@@ -12148,10 +12148,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What protocol or technology requires switches to be in server mode or client mode?",
     "options": [
+      "VRRP",
+      "SSH",
       "VTP",
-      "The switch drops the frame.",
-      "The switch forwards the frame out all ports except the incoming port.",
-      "The collision domain is expanded."
+      "STP"
     ],
     "correct_answers": [
       "VTP"
@@ -12164,10 +12164,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What are two reasons a network administrator would segment a network with a Layer 2 switch? (Choose two.)",
     "options": [
-      "The switch forwards the frame out of the specified port.",
-      "The switch adds the MAC address and incoming port number to the table.",
-      "The switch updates the refresh timer for the entry.",
-      "to enhance user bandwidth\nto isolate traffic between segments"
+      "to enhance user bandwidth\nto isolate traffic between segments",
+      "2682112",
+      "DHCP starvation",
+      "turning on DHCP snooping"
     ],
     "correct_answers": [
       "to enhance user bandwidth\nto isolate traffic between segments"
@@ -12192,10 +12192,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network administrator is using the router-on-a-stick model to configure a switch and a router for inter-VLAN routing. What configuration should be made on the switch port that connects to the router?",
     "options": [
-      "native VLAN mismatch",
-      "vlan.dat in flash memory",
+      "RTA is using the same subnet for VLAN 20 and VLAN 30.",
       "Configure the port as an 802.1q trunk port.",
-      "default VLAN"
+      "The VLAN that is used by PC-A is not in the list of allowed VLANs on the trunk.",
+      "It enables DAI on specific switch interfaces previously configured with DHCP snooping."
     ],
     "correct_answers": [
       "Configure the port as an 802.1q trunk port."
@@ -12208,10 +12208,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What are three techniques for mitigating VLAN attacks? (Choose three.)",
     "options": [
-      "access mode instead of trunk mode",
-      "vlan.dat in flash memory",
-      "allowed VLAN list",
-      "Enable trunking manually\nDisable DTP.\nSet the native VLAN to an unused VLAN."
+      "Enable trunking manually\nDisable DTP.\nSet the native VLAN to an unused VLAN.",
+      "untagged",
+      "rogue access point",
+      "channels 1, 6, and 11"
     ],
     "correct_answers": [
       "Enable trunking manually\nDisable DTP.\nSet the native VLAN to an unused VLAN."
@@ -12225,9 +12225,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "Match the DHCP message types to the order of the DHCPv4 process.",
     "options": [
       "1. DHCPDISCOVER. 2. DHCPOFFER. 3. DHCPREQUEST. 4. DHCPACK.",
-      "stateless DHCPv6",
-      "DHCP snooping",
-      "SLAAC"
+      "The FA0/0 interface is missing the command that informs the clients to use stateful DHCPv6.",
+      "It uses the MAC-address-to-IP-address binding database to validate an ARP packet.",
+      "The state is not maintained by the DHCPv6 server under stateless DHCPv6 operation."
     ],
     "correct_answers": [
       "1. DHCPDISCOVER. 2. DHCPOFFER. 3. DHCPREQUEST. 4. DHCPACK."
@@ -12241,10 +12241,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "In which situation would a technician use the show interfaces switch command?",
     "options": [
-      "The collision domain is expanded.",
+      "Copy the running configuration to the startup configuration.",
+      "alternate, designated, root, root",
       "when packets are being dropped from a particular directly attached host",
-      "The switch updates the refresh timer for the entry.",
-      "The switch adds the MAC address and incoming port number to the table."
+      "The switch will forward the frame out all ports except the incoming port."
     ],
     "correct_answers": [
       "when packets are being dropped from a particular directly attached host"
@@ -12257,10 +12257,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is a drawback of the local database method of securing device access that can be solved by using AAA with centralized servers?",
     "options": [
-      "Dynamic ARP Inspection",
+      "Immediately after successful authentication against an AAA data source",
       "User accounts must be configured locally on each device, which is an unscalable authentication solution.",
-      "Root guard",
-      "VLAN hopping"
+      "DAI will validate only the destination MAC addresses.",
+      "The VLANs for user access ports should be different VLANs than any native VLANs used on trunk ports."
     ],
     "correct_answers": [
       "User accounts must be configured locally on each device, which is an unscalable authentication solution."
@@ -12273,10 +12273,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What action does a DHCPv4 client take if it receives more than one DHCPOFFER from multiple DHCP servers?",
     "options": [
-      "DHCPREQUEST",
-      "DHCPACK",
-      "DHCPv6 Guard",
-      "It sends a DHCPREQUEST that identifies which lease offer the client is accepting."
+      "It enables DHCP snooping globally on a switch.",
+      "The state is not maintained by the DHCPv6 server under stateless DHCPv6 operation.",
+      "It sends a DHCPREQUEST that identifies which lease offer the client is accepting.",
+      "The interface is incorrect."
     ],
     "correct_answers": [
       "It sends a DHCPREQUEST that identifies which lease offer the client is accepting."
@@ -12289,10 +12289,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. The network administrator is configuring the port security feature on switch SWC. The administrator issued the command show port-security interface fa 0/2 to verify the configuration. What can be concluded from the output that is shown? (Choose three.) Switching, Routing, and Wireless Essentials ( Version 7.00) - SRWE Final Exam",
     "options": [
-      "channels 1, 6, and 11",
       "This port is currently up.\nSecurity violations will cause this port to shut down immediately.\nThe switch port mode for this interface is access mode.",
-      "SSID broadcast",
-      "rogue access point"
+      "Enable port security.",
+      "broadcast DHCPREQUEST",
+      "floating static route"
     ],
     "correct_answers": [
       "This port is currently up.\nSecurity violations will cause this port to shut down immediately.\nThe switch port mode for this interface is access mode."
@@ -12306,10 +12306,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What method of wireless authentication is dependent on a RADIUS authentication server?",
     "options": [
+      "WPA and TKIP",
+      "WPA3 and AES",
       "WPA2 Enterprise",
-      "TKIP",
-      "evil twin",
-      "AES"
+      "WPA2 Personal"
     ],
     "correct_answers": [
       "WPA2 Enterprise"
@@ -12322,10 +12322,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network administrator has found a user sending a double-tagged 802.1Q frame to a switch. What is the best solution to prevent this type of attack?",
     "options": [
-      "Dynamic ARP Inspection",
+      "User accounts must be configured locally on each device, which is an unscalable authentication solution.",
       "The VLANs for user access ports should be different VLANs than any native VLANs used on trunk ports.",
-      "Root guard",
-      "authenticator"
+      "Immediately after successful authentication against an AAA data source",
+      "an uplink port to another switch"
     ],
     "correct_answers": [
       "The VLANs for user access ports should be different VLANs than any native VLANs used on trunk ports."
@@ -12338,10 +12338,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. Which two conclusions can be drawn from the output? (Choose two.)",
     "options": [
-      "SNMP",
       "The EtherChannel is down.\nThe port channel ID is 2.",
-      "DTP",
-      "EIGRP"
+      "wireless router",
+      "::/0",
+      "RADIUS"
     ],
     "correct_answers": [
       "The EtherChannel is down.\nThe port channel ID is 2."
@@ -12355,10 +12355,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Match the step number to the sequence of stages that occur during the HSRP failover process.",
     "options": [
-      "VTP",
-      "VRRP",
-      "PVST+",
-      "1. The forwarding router fails. 2. The standby router stops receiving hello messages. 3. The standby router\nassumes the forwarding role using the virtual gateway IP and MAC addresses."
+      "DTP",
+      "1. The forwarding router fails. 2. The standby router stops receiving hello messages. 3. The standby router\nassumes the forwarding role using the virtual gateway IP and MAC addresses.",
+      "traps",
+      "enabling DHCPv6 Guard"
     ],
     "correct_answers": [
       "1. The forwarding router fails. 2. The standby router stops receiving hello messages. 3. The standby router\nassumes the forwarding role using the virtual gateway IP and MAC addresses."
@@ -12372,10 +12372,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "On a Cisco 3504 WLC Summary page ( Advanced > Summary ), which tab allows a network administrator to configure a particular WLAN with a WPA2 policy?",
     "options": [
-      "CAPWAP",
-      "WLANs",
-      "2.4 GHz band",
-      "rogue access point"
+      "restrict",
+      "EtherChannel",
+      "STP",
+      "WLANs"
     ],
     "correct_answers": [
       "WLANs"
@@ -12400,10 +12400,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Users are complaining of sporadic access to the internet every afternoon. What should be done or checked?",
     "options": [
+      "MAC address of the virtual router",
       "Check the statistics on the default route for oversaturation.",
-      "RIPv2",
-      "OSPF",
-      "GLBP"
+      "A cable has not been attached to the port.",
+      "Remove the route using the no ip route command."
     ],
     "correct_answers": [
       "Check the statistics on the default route for oversaturation."
@@ -12416,10 +12416,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What action takes place when the source MAC address of a frame entering a switch appears in the MAC address table associated with a different port?",
     "options": [
-      "2.4 GHz band",
-      "WPA2 Enterprise",
-      "channels 1, 6, and 11",
-      "The switch replaces the old entry and uses the more current port."
+      "The switch replaces the old entry and uses the more current port.",
+      "Create static routes to all internal networks and a default route to the internet.",
+      "Change the destination network and mask to 0.0.0.0 0.0.0.0",
+      "Source MAC: 00E0.FE91.7799 Source IP: 10.1.1.10"
     ],
     "correct_answers": [
       "The switch replaces the old entry and uses the more current port."
@@ -12432,10 +12432,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network administrator is configuring a WLAN. Why would the administrator use a WLAN controller?",
     "options": [
-      "2.4 GHz band",
-      "TKIP",
-      "WPA2 Personal",
-      "to facilitate group configuration and management of multiple WLANs through a WLC"
+      "Change the destination network and mask to 0.0.0.0 0.0.0.0",
+      "to facilitate group configuration and management of multiple WLANs through a WLC",
+      "Link types are determined automatically.",
+      "Source MAC: 00E0.FE91.7799 Source IP: 10.1.1.10"
     ],
     "correct_answers": [
       "to facilitate group configuration and management of multiple WLANs through a WLC"
@@ -12448,10 +12448,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A new Layer 3 switch is connected to a router and is being configured for interVLAN routing. What are three of the five steps required for the configuration? (Choose three.)",
     "options": [
+      "CONTROLLER",
       "Case 7 (NEW):\ncreating SVI interfaces\nenabling IP routing\nassigning ports to VLANs\nCase 1:\nentering \"no switchport\" on the port connected to the router\nassigning ports to VLANs\nenabling IP routing\nCase 2:\nassigning ports to VLANs\ncreating SVI interfaces\ncreating VLANs\nCase 3:\nassigning ports to VLANs\nenabling IP routing\nentering \"no switchport\" on the port connected to the router\nCase 4:\nenabling IP routing\nassigning ports to VLANs\ncreating SVI interfaces\nCase 5:\nassigning ports to VLANs\nenabling IP routing\ncreating SVI interfaces\nCase 6:\nenabling IP routing\nentering \"no switchport\" on the port connected to the router\nassigning ports to VLANs",
-      "allowed VLAN list",
-      "VLAN configuration",
-      "access mode instead of trunk mode"
+      "Configure SSH.",
+      "DTP"
     ],
     "correct_answers": [
       "Case 7 (NEW):\ncreating SVI interfaces\nenabling IP routing\nassigning ports to VLANs\nCase 1:\nentering \"no switchport\" on the port connected to the router\nassigning ports to VLANs\nenabling IP routing\nCase 2:\nassigning ports to VLANs\ncreating SVI interfaces\ncreating VLANs\nCase 3:\nassigning ports to VLANs\nenabling IP routing\nentering \"no switchport\" on the port connected to the router\nCase 4:\nenabling IP routing\nassigning ports to VLANs\ncreating SVI interfaces\nCase 5:\nassigning ports to VLANs\nenabling IP routing\ncreating SVI interfaces\nCase 6:\nenabling IP routing\nentering \"no switchport\" on the port connected to the router\nassigning ports to VLANs"
@@ -12464,10 +12464,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which three statements accurately describe duplex and speed settings on Cisco 2960 switches? (Choose three.)",
     "options": [
+      "2682112",
+      "Configure SSH.",
       "An autonegotiation failure can result in connectivity issues.\nWhen the speed is set to 1000 Mb/s, the switch ports will operate in full-duplex mode.\nThe duplex and speed settings of each switch port can be manually configured.",
-      "The switch adds the MAC address and incoming port number to the table.",
-      "The switch forwards the frame out of the specified port.",
-      "The switch drops the frame."
+      "DTP"
     ],
     "correct_answers": [
       "An autonegotiation failure can result in connectivity issues.\nWhen the speed is set to 1000 Mb/s, the switch ports will operate in full-duplex mode.\nThe duplex and speed settings of each switch port can be manually configured."
@@ -12480,10 +12480,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. A network administrator configures R1 for inter- VLAN routing between VLAN 10 and VLAN 20. However, the devices in VLAN 10 and VLAN 20 cannot communicate. Based on the configuration in the exhibit, what is a possible cause for the problem?",
     "options": [
+      "Disable trunk negotiation for trunk ports and statically set nontrunk ports as access ports.",
+      "It enables DAI on specific switch interfaces previously configured with DHCP snooping.",
       "The encapsulation is misconfigured on a subinterface.",
-      "data VLAN",
-      "native VLAN mismatch",
-      "management VLAN"
+      "RTA is using the same subnet for VLAN 20 and VLAN 30."
     ],
     "correct_answers": [
       "The encapsulation is misconfigured on a subinterface."
@@ -12497,10 +12497,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network administrator uses the spanning-tree portfast bpduguard default global configuration command to enable BPDU guard on a switch. However, BPDU guard is not activated on all access ports. What is the cause of the issue?",
     "options": [
+      "rogue switches on a network",
+      "The interface must be initially configured with the switchport mode access command.",
       "PortFast is not configured on all access ports.",
-      "BPDU guard",
-      "authenticator",
-      "Dynamic ARP Inspection"
+      "MAC address table overflow"
     ],
     "correct_answers": [
       "PortFast is not configured on all access ports."
@@ -12513,9 +12513,9 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which two types of spanning tree protocols can cause suboptimal traffic flows because they assume only one spanning-tree instance for the entire bridged network? (Choose two.)",
     "options": [
-      "The size of the broadcast domain is increased.",
-      "The switch updates the refresh timer for the entry.",
-      "The switch adds the MAC address and incoming port number to the table.",
+      "Enable port security.",
+      "administrative distance",
+      "HSRP",
       "RSTP\nSTP"
     ],
     "correct_answers": [
@@ -12529,9 +12529,9 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. A network administrator is configuring the router R1 for IPv6 address assignment. Based on the partial configuration, which IPv6 global unicast address assignment scheme does the administrator intend to implement?",
     "options": [
-      "DHCPNAK",
-      "DHCPv6 Guard",
-      "DHCP starvation",
+      "enabling DHCPv6 Guard",
+      "STP",
+      "DTP",
       "stateful"
     ],
     "correct_answers": [
@@ -12546,10 +12546,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A WLAN engineer deploys a WLC and five wireless APs using the CAPWAP protocol with the DTLS feature to secure the control plane of the network devices. While testing the wireless network, the WLAN engineer notices that data traffic is being exchanged between the WLC and the APs in plain-text and is not being encrypted. What is the most likely reason for this?",
     "options": [
-      "RADIUS",
+      "enabling DHCPv6 Guard",
       "Although DTLS is enabled by default to secure the CAPWAP control channel, it is disabled by default for the\ndata channel.",
-      "5 GHz band",
-      "channels 1, 5, and 9"
+      "2682112",
+      "STP"
     ],
     "correct_answers": [
       "Although DTLS is enabled by default to secure the CAPWAP control channel, it is disabled by default for the\ndata channel."
@@ -12562,10 +12562,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A new switch is to be added to an existing network in a remote office. The network administrator does not want the technicians in the remote office to be able to add new VLANs to the switch, but the switch should receive VLAN updates from the VTP domain. Which two steps must be performed to configure VTP on the new switch to meet these conditions? (Choose two.)",
     "options": [
-      "Configure the new switch as a VTP client.\nConfigure the existing VTP domain name on the new switch.",
-      "trunk encapsulation mismatch",
-      "voice VLAN",
-      "management VLAN"
+      "turning on DHCP snooping",
+      "WLANs",
+      "Trunk2",
+      "Configure the new switch as a VTP client.\nConfigure the existing VTP domain name on the new switch."
     ],
     "correct_answers": [
       "Configure the new switch as a VTP client.\nConfigure the existing VTP domain name on the new switch."
@@ -12578,10 +12578,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Refer to the exhibit. Consider that the main power has just been restored. PC3 issues a broadcast IPv4 DHCP request. To which port will SW1 forward this request?",
     "options": [
+      "The interface is incorrect.",
       "to Fa0/1, Fa0/2, and Fa0/3 only",
-      "DHCPACK",
-      "DHCPNAK",
-      "DHCPDISCOVER"
+      "It sends a DHCPREQUEST that identifies which lease offer the client is accepting.",
+      "It uses the MAC-address-to-IP-address binding database to validate an ARP packet."
     ],
     "correct_answers": [
       "to Fa0/1, Fa0/2, and Fa0/3 only"
@@ -12595,10 +12595,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What action takes place when the source MAC address of a frame entering a switch is not in the MAC address table?",
     "options": [
-      "The size of the broadcast domain is increased.",
-      "The switch forwards the frame out all ports except the incoming port.",
-      "The switch updates the refresh timer for the entry.",
-      "The switch adds the MAC address and incoming port number to the table.\nCase 2:\nThe switch adds the MAC address and incoming port number to the table."
+      "Configure SSH.",
+      "The switch adds the MAC address and incoming port number to the table.\nCase 2:\nThe switch adds the MAC address and incoming port number to the table.",
+      "wireless router",
+      "2682112"
     ],
     "correct_answers": [
       "The switch adds the MAC address and incoming port number to the table.\nCase 2:\nThe switch adds the MAC address and incoming port number to the table."
@@ -12611,10 +12611,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Employees are unable to connect to servers on one of the internal networks. What should be done or checked?",
     "options": [
-      "SNMP",
-      "PAgP",
-      "GLBP",
-      "Use the \"show ip interface brief\" command to see if an interface is down."
+      "Verify that the static route to the server is present in the routing table.",
+      "1. DHCPDISCOVER. 2. DHCPOFFER. 3. DHCPREQUEST. 4. DHCPACK.",
+      "Use the \"show ip interface brief\" command to see if an interface is down.",
+      "to Fa0/1, Fa0/2, and Fa0/3 only"
     ],
     "correct_answers": [
       "Use the \"show ip interface brief\" command to see if an interface is down."
@@ -12627,10 +12627,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is the effect of entering the ip dhcp snooping configuration command on a switch?",
     "options": [
-      "DHCPOFFER",
-      "DHCPACK",
-      "It enables DHCP snooping globally on a switch.",
-      "DHCPv6 Guard"
+      "to Fa0/1, Fa0/2, and Fa0/3 only",
+      "The ip helper-address command is missing.",
+      "The state is not maintained by the DHCPv6 server under stateless DHCPv6 operation.",
+      "It enables DHCP snooping globally on a switch."
     ],
     "correct_answers": [
       "It enables DHCP snooping globally on a switch."
@@ -12643,10 +12643,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "An administrator notices that large numbers of packets are being dropped on one of the branch routers. What should be done or checked?",
     "options": [
+      "send the packet out interface Serial0/0/1",
+      "Remove the route using the no ip route command.",
       "Check the routing table for a missing static route.",
-      "GigabitEthernet0/0",
-      "Serial0/0/1",
-      "default static route"
+      "Ethernet multiaccess interfaces will require fully specified static routes to avoid routing inconsistencies."
     ],
     "correct_answers": [
       "Check the routing table for a missing static route."
@@ -12659,10 +12659,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Branch users were able to access a site in the morning but have had no connectivity with the site since lunch time. What should be done or checked?",
     "options": [
-      "HSRP",
-      "Verify that the static route to the server is present in the routing table.",
-      "RIPv2",
-      "SSH"
+      "It uses the MAC-address-to-IP-address binding database to validate an ARP packet.",
+      "The VLANs for user access ports should be different VLANs than any native VLANs used on trunk ports.",
+      "The switch updates the refresh timer for the entry.",
+      "Verify that the static route to the server is present in the routing table."
     ],
     "correct_answers": [
       "Verify that the static route to the server is present in the routing table."
@@ -12675,10 +12675,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is the effect of entering the switchport port-security configuration command on a switch?",
     "options": [
-      "BPDU guard",
-      "MAC address table overflow",
-      "VLAN hopping",
-      "It enables port security on an interface."
+      "PortFast is not configured on all access ports.",
+      "all PortFast-enabled ports",
+      "It enables port security on an interface.",
+      "sticky secure MAC addresses"
     ],
     "correct_answers": [
       "It enables port security on an interface."
@@ -12691,10 +12691,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network administrator is configuring a WLAN. Why would the administrator use multiple lightweight APs?",
     "options": [
-      "channels 1, 5, and 9",
-      "AES",
-      "to facilitate group configuration and management of multiple WLANs through a WLC",
-      "evil twin"
+      "to eliminate outsiders scanning for available SSIDs in the area",
+      "Set the WAN connection in the wireless router as a DHCP client.",
+      "because VLAN 99 has not yet been created",
+      "to facilitate group configuration and management of multiple WLANs through a WLC"
     ],
     "correct_answers": [
       "to facilitate group configuration and management of multiple WLANs through a WLC"
@@ -12707,10 +12707,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A network administrator is configuring a WLAN. Why would the administrator use RADIUS servers on the network?",
     "options": [
-      "TKIP",
-      "rogue access point",
+      "Users will not be able to use the WLAN.",
       "to restrict access to the WLAN by authorized, authenticated users only",
-      "2.4 GHz band"
+      "to facilitate group configuration and management of multiple WLANs through a WLC",
+      "Source MAC: 00E0.FE91.7799 Source IP: 10.1.1.10"
     ],
     "correct_answers": [
       "to restrict access to the WLAN by authorized, authenticated users only"
@@ -12723,10 +12723,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is the effect of entering the switchport mode access configuration command on a switch?",
     "options": [
-      "It disables DTP on a non-trunking interface.",
-      "The switch drops the frame.",
-      "The switch adds the MAC address and incoming port number to the table.",
-      "The switch updates the refresh timer for the entry."
+      "when packets are being dropped from a particular directly attached host",
+      "It enables portfast on a specific switch interface.",
+      "Configure either trunk port in the dynamic desirable mode.",
+      "It disables DTP on a non-trunking interface."
     ],
     "correct_answers": [
       "It disables DTP on a non-trunking interface."
@@ -12740,9 +12740,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "A network administrator has configured a router for stateless DHCPv6 operation. However, users report that workstations are not receiving DNS server information. Which two router configuration lines should be verified to ensure that stateless DHCPv6 service is properly configured? (Choose two.)",
     "options": [
       "ipv6 dhcp pool\nThe dns-server line is included in the ipv6 dhcp pool section.\nThe ipv6 nd other-config-flag is entered for the interface that faces the LAN segment. ipv6 dhcp pool ipv6 nd\nmanaged-config-flag",
-      "DHCPACK",
-      "DHCP starvation",
-      "ip helper-address"
+      "FE80::/10",
+      "floating static route",
+      "Dynamic ARP Inspection"
     ],
     "correct_answers": [
       "ipv6 dhcp pool\nThe dns-server line is included in the ipv6 dhcp pool section.\nThe ipv6 nd other-config-flag is entered for the interface that faces the LAN segment. ipv6 dhcp pool ipv6 nd\nmanaged-config-flag"
@@ -12756,9 +12756,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "Refer to the exhibit. An administrator is attempting to install an IPv6 static route on router R1 to reach the network attached to router R2. After the static route command is entered, connectivity to the network is still failing. What error has been made in the static route configuration?",
     "options": [
       "The interface is incorrect.",
-      "DHCPACK",
-      "DHCPDISCOVER",
-      "DHCP snooping"
+      "The ip helper-address command is missing.",
+      "It uses the MAC-address-to-IP-address binding database to validate an ARP packet.",
+      "to Fa0/1, Fa0/2, and Fa0/3 only"
     ],
     "correct_answers": [
       "The interface is incorrect."
@@ -12772,10 +12772,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What action takes place when a frame entering a switch has a unicast destination MAC address that is not in the MAC address table?",
     "options": [
-      "The switch updates the refresh timer for the entry.",
+      "the source MAC address and the incoming port",
       "The switch will forward the frame out all ports except the incoming port.",
-      "The collision domain is expanded.",
-      "The size of the broadcast domain is increased."
+      "SW1 floods the frame on all ports on SW1, excluding the port through which the frame entered the switch.",
+      "The broadcast domain expands to all switches."
     ],
     "correct_answers": [
       "The switch will forward the frame out all ports except the incoming port."
@@ -12788,10 +12788,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is the effect of entering the ip arp inspection vlan 10 configuration command on a switch?",
     "options": [
-      "voice VLAN",
-      "management VLAN",
-      "access mode instead of trunk mode",
-      "It enables DAI on specific switch interfaces previously configured with DHCP snooping."
+      "It enables DAI on specific switch interfaces previously configured with DHCP snooping.",
+      "RTA is using the same subnet for VLAN 20 and VLAN 30.",
+      "The VLAN that is used by PC-A is not in the list of allowed VLANs on the trunk.",
+      "It enters configuration mode for a switch virtual interface."
     ],
     "correct_answers": [
       "It enables DAI on specific switch interfaces previously configured with DHCP snooping."
@@ -12804,10 +12804,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What protocol or technology manages trunk negotiations between switches?",
     "options": [
-      "data VLAN",
+      "PVST+",
+      "RADIUS",
       "DTP",
-      "VLAN configuration",
-      "voice VLAN"
+      "HSRP"
     ],
     "correct_answers": [
       "DTP"
@@ -12821,9 +12821,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "A network administrator is configuring a WLAN. Why would the administrator apply WPA2 with AES to the WLAN?",
     "options": [
       "to provide privacy and integrity to wireless traffic by using encryption",
-      "evil twin",
-      "WPA2 Enterprise",
-      "channels 1, 6, and 11"
+      "Change the destination network and mask to 0.0.0.0 0.0.0.0",
+      "The switch replaces the old entry and uses the more current port.",
+      "because VLAN 99 has not yet been created"
     ],
     "correct_answers": [
       "to provide privacy and integrity to wireless traffic by using encryption"
@@ -12837,9 +12837,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "Users on a LAN are unable to get to a company web server but are able to get elsewhere. What should be done or checked?",
     "options": [
       "Verify that the static route to the server is present in the routing table.",
-      "CDP",
-      "PVST+",
-      "SNMP"
+      "Remove the route using the no ip route command.",
+      "The interface must be initially configured with the switchport mode access command.",
+      "R1 is configured as a DHCPv4 relay agent."
     ],
     "correct_answers": [
       "Verify that the static route to the server is present in the routing table."
@@ -12852,9 +12852,9 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What IPv6 prefix is designed for link-local communication?",
     "options": [
-      "DHCPDISCOVER",
-      "SLAAC",
-      "stateless DHCPv6",
+      "restrict",
+      "channels 1, 6, and 11",
+      "VTP",
       "fe80::/10"
     ],
     "correct_answers": [
@@ -12880,10 +12880,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is the effect of entering the ip arp inspection validate src-mac configuration command on a switch?",
     "options": [
-      "Root guard",
-      "protect",
-      "Dynamic ARP Inspection",
-      "It checks the source L2 address in the Ethernet header against the sender L2 address in the ARP body."
+      "MAC address table overflow",
+      "The VLANs for user access ports should be different VLANs than any native VLANs used on trunk ports.",
+      "It checks the source L2 address in the Ethernet header against the sender L2 address in the ARP body.",
+      "Immediately after successful authentication against an AAA data source"
     ],
     "correct_answers": [
       "It checks the source L2 address in the Ethernet header against the sender L2 address in the ARP body."
@@ -12896,10 +12896,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What protocol or technology is a Cisco proprietary protocol that is automatically enabled on 2960 switches?",
     "options": [
-      "The switch forwards the frame out of the specified port.",
-      "The switch updates the refresh timer for the entry.",
-      "The switch adds the MAC address and incoming port number to the table.",
-      "DTP"
+      "VRRP",
+      "DTP",
+      "SSH",
+      "RADIUS"
     ],
     "correct_answers": [
       "DTP"
@@ -12912,10 +12912,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What protocol or technology uses a standby router to assume packet- forwarding responsibility if the active router fails?",
     "options": [
-      "host route",
+      "EIGRP",
       "HSRP",
-      "administrative distance",
-      "default static route"
+      "VRRP",
+      "PAgP"
     ],
     "correct_answers": [
       "HSRP"
@@ -12928,10 +12928,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What is the effect of entering the show ip dhcp snooping binding configuration command on a switch?",
     "options": [
-      "DHCP snooping",
-      "SLAAC",
+      "The FA0/0 interface is missing the command that informs the clients to use stateful DHCPv6.",
       "It displays the IP-to-MAC address associations for switch interfaces.",
-      "DHCPACK"
+      "It uses the MAC-address-to-IP-address binding database to validate an ARP packet.",
+      "The state is not maintained by the DHCPv6 server under stateless DHCPv6 operation."
     ],
     "correct_answers": [
       "It displays the IP-to-MAC address associations for switch interfaces."
@@ -12944,10 +12944,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What action takes place when the source MAC address of a frame entering a switch is in the MAC address table?",
     "options": [
-      "The size of the broadcast domain is increased.",
+      "It disables DTP on a non-trunking interface.",
       "The switch updates the refresh timer for the entry.",
-      "The switch drops the frame.",
-      "The switch forwards the frame out all ports except the incoming port."
+      "when the Layer 2 switch needs to be remotely managed",
+      "alternate, designated, root, root"
     ],
     "correct_answers": [
       "The switch updates the refresh timer for the entry."
@@ -12960,10 +12960,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "What defines a host route on a Cisco router?",
     "options": [
-      "Serial0/0/1",
       "An IPv4 static host route configuration uses a destination IP address of a specific device and a /32 subnet\nmask.",
-      "floating static route",
-      "default static route"
+      "administrative distance",
+      "DTP",
+      "traps"
     ],
     "correct_answers": [
       "An IPv4 static host route configuration uses a destination IP address of a specific device and a /32 subnet\nmask."
@@ -12988,10 +12988,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A technician is configuring a wireless network for a small business using a SOHO wireless router. Which two authentication methods are used, if the router is configured with WPA2? (Choose two.)",
     "options": [
-      "CAPWAP",
       "personal\nenterprise",
-      "channels 1, 6, and 11",
-      "evil twin"
+      "SLAAC",
+      "::/0",
+      "WPA2 Enterprise"
     ],
     "correct_answers": [
       "personal\nenterprise"
@@ -13005,9 +13005,9 @@ window.NETWORKING_2_QUESTIONS = [
     "question": "Which mitigation technique would prevent rogue servers from providing false IPv6 configuration parameters to clients?",
     "options": [
       "enabling DHCPv6 Guard",
-      "DHCPOFFER",
-      "DHCP starvation",
-      "ip helper-address"
+      "management VLAN",
+      "Serial0/0/0",
+      "wireless router"
     ],
     "correct_answers": [
       "enabling DHCPv6 Guard"
@@ -13020,10 +13020,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "A PC has sent an RS message to an IPv6 router attached to the same network. Which two pieces of information will the router send to the client? (Choose two.)",
     "options": [
-      "ip helper-address",
-      "DHCPv6 Guard",
       "prefix length\nprefix",
-      "DHCPNAK"
+      "Trunk2",
+      "authenticator",
+      "RADIUS"
     ],
     "correct_answers": [
       "prefix length\nprefix"
@@ -13052,10 +13052,10 @@ window.NETWORKING_2_QUESTIONS = [
     "type": "multiple_choice",
     "question": "Which three components are combined to form a bridge ID?",
     "options": [
-      "extended system ID\nbridge priority\nMAC address",
-      "SSH",
       "DTP",
-      "HSRP"
+      "broadcast DHCPREQUEST",
+      "DTP",
+      "extended system ID\nbridge priority\nMAC address"
     ],
     "correct_answers": [
       "extended system ID\nbridge priority\nMAC address"

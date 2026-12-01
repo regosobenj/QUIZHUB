@@ -51,6 +51,37 @@
     });
   }
 
+
+  function showSetSelector() {
+    if (typeof Swal === 'undefined') return;
+    Swal.fire({
+      title: 'Select Networking 2 Set',
+      html: `
+        <p style="margin-bottom: 1rem; color: var(--text-secondary);">Choose which question set you want to take:</p>
+        <div style="display:flex; flex-direction:column; gap:0.75rem;">
+          <button id="pickSet1" class="btn-primary" style="padding:0.75rem 1rem; font-size:1rem; cursor:pointer;">📘 Set 1: Networking 2 (627 Qs)</button>
+          <button id="pickSet2" class="btn-primary" style="padding:0.75rem 1rem; font-size:1rem; cursor:pointer;">📗 Set 2: CCNA 2 SRWE (209 Qs)</button>
+          <button id="pickAll" class="btn-secondary" style="padding:0.65rem 1rem; font-size:0.95rem; cursor:pointer;">📚 All Sets (836 Qs)</button>
+        </div>
+      `,
+      showConfirmButton: false,
+      allowOutsideClick: true,
+      didOpen: () => {
+        const applySet = (val, startIdx) => {
+          categoryFilter = val;
+          if (categoryFilterSelect) categoryFilterSelect.value = val;
+          currentIndex = startIdx;
+          renderGrid();
+          renderQuestion(currentIndex);
+          Swal.close();
+        };
+        document.getElementById('pickSet1')?.addEventListener('click', () => applySet('Networking 2', 0));
+        document.getElementById('pickSet2')?.addEventListener('click', () => applySet('Set 2: CCNA 2 SRWE', 627));
+        document.getElementById('pickAll')?.addEventListener('click', () => applySet('ALL', 0));
+      }
+    });
+  }
+
   // Initialize
   function init() {
     loadSavedState();
@@ -59,6 +90,7 @@
     renderGrid();
     renderQuestion(currentIndex);
     updateStats();
+    showSetSelector();
   }
 
   function setupEventListeners() {
@@ -956,6 +988,7 @@
     renderQuestion(currentIndex);
     renderGrid();
     updateStats();
+    showSetSelector();
   }
 
   function updateStats() {
